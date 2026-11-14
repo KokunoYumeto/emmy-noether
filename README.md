@@ -31,7 +31,7 @@ The Traditional-character Chinese edition is generated from the Simplified Chine
 
 ## German source text
 
-The German text of the works, compared page by page with the printed originals (release [noether-de-2026-10-26](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/noether-de-2026-10-26)): text as printed, [PDF, 458 pp.](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-de-2026-10-26/01-noether-de-base.pdf) · [LaTeX](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-de-2026-10-26/02-noether-de-base.tex); text with the misprints corrected, [PDF, 458 pp.](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-de-2026-10-26/04-noether-de-emendations.pdf) · [LaTeX](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-de-2026-10-26/05-noether-de-emendations.tex); [sources ZIP](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-de-2026-10-26/03-noether-de-sources.zip) · [list of changes](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-de-2026-10-26/08-noether-de-corrections.json). The formulas of the translations follow this text. AI-transcribed LaTeX text of the original printings (German editions NOETH-DE-ED-0001 to ED-0040); comparison with the printed pages and corrections: Claude Opus 5.5 (Anthropic), 26 October 2026. Earlier working sources are kept in [modern-latex-manuscripts/sources/noether](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/sources/noether).
+The German text of the works, compared page by page with the printed originals (release [noether-de-2026-10-26](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/noether-de-2026-10-26)): text as printed, [PDF, 458 pp.](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-de-2026-10-26/01-noether-de-base.pdf) · [LaTeX](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-de-2026-10-26/02-noether-de-base.tex); text with the misprints corrected, [PDF, 458 pp.](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-de-2026-10-26/04-noether-de-emendations.pdf) · [LaTeX](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-de-2026-10-26/05-noether-de-emendations.tex); [sources ZIP](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-de-2026-10-26/03-noether-de-sources.zip) · [list of changes](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-de-2026-10-26/08-noether-de-corrections.json). The formulas of the translations follow this text. AI-transcribed LaTeX text of the original printings (German editions NOETH-DE-ED-0001 to ED-0040); comparison with the printed pages and corrections: Claude Opus 5.5 (Anthropic, effort not recorded), 26 October 2026. Earlier working sources are kept in [modern-latex-manuscripts/sources/noether](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/sources/noether).
 
 ## Partial translations
 
@@ -51,17 +51,17 @@ All translations listed here are AI-translated.
 
 | Edition | Translation | Corrections and typesetting |
 |---|---|---|
-| English | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026 |
-| French | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026 |
-| Korean | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026 |
-| Chinese, Simplified | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026. Compilation and script-conversion program: OpenAI Codex (GPT-5.6 Sol, Ultra), 12 August 2026 |
+| English | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort not recorded), 26–27 October 2026 |
+| French | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), October 2026; Claude Opus 5.5 (Anthropic, effort not recorded), 26–27 October 2026 |
+| Korean | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), October 2026; Claude Opus 5.5 (Anthropic, effort not recorded), 26–27 October 2026 |
+| Chinese, Simplified | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort not recorded), 26–27 October 2026. Compilation and script-conversion program: OpenAI Codex (GPT-5.6 Sol, Ultra), 12 August 2026 |
 | Chinese, Traditional characters | Generated from the Simplified Chinese text (opencc-python-reimplemented 0.1.7, s2t) | As for the Simplified Chinese edition |
-| Spanish | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026 |
-| Russian | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026 |
-| Ukrainian | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026 |
-| Interslavic, Latin script | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026 |
-| Interslavic, Cyrillic script | Cyrillic-script form of the Interslavic text; OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026 |
-| Japanese | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026 |
+| Spanish | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort not recorded), 26–27 October 2026 |
+| Russian | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort not recorded), 26–27 October 2026 |
+| Ukrainian | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort not recorded), 26–27 October 2026 |
+| Interslavic, Latin script | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort not recorded), 26–27 October 2026 |
+| Interslavic, Cyrillic script | Cyrillic-script form of the Interslavic text; OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort not recorded), 26–27 October 2026 |
+| Japanese | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort not recorded), 26–27 October 2026 |
 | Arabic | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra) |
 | Persian | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra) |
 | Indonesian | OpenAI Codex (model not recorded) | OpenAI Codex (GPT-6 Astra, Ultra) |
@@ -119,7 +119,7 @@ The PDFs of the following editions have no bookmarks: Spanish; Russian; Ukrainia
 
 ## Licence of this page
 
-This page, its catalogue and its code were drafted by AI (Claude Opus 5.5, Anthropic) from the published releases. To the extent rights exist in them, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The dedication does not cover the editions listed, which keep the rights statements summarized above. See [LICENSE.md](LICENSE.md).
+This page, its catalogue and its code were drafted by AI (Claude Opus 5.5 (effort not recorded), Anthropic) from the published releases. To the extent rights exist in them, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The dedication does not cover the editions listed, which keep the rights statements summarized above. See [LICENSE.md](LICENSE.md).
 
 ## Support
 
