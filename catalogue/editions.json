@@ -1,6 +1,6 @@
 {
  "schema": "noether-translations-catalogue/1.0.0",
- "generated_utc": "2026-11-15T15:41:40+00:00",
+ "generated_utc": "2026-11-15T16:16:43+00:00",
  "corpus": {
   "author": "Emmy Noether (1882-1935)",
   "contents": "Papers 1-43; the lectures \"Algebra der hyperkomplexen Größen\" (winter semester 1929/30) written up by M. Deuring; H. Kapferer's paper with its supplement written jointly with E. Noether; bibliography and the lists of short communications, book reviews and books produced with Emmy Noether's participation.",
@@ -181,16 +181,16 @@
     {
      "name": "03-noether-en-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/03-noether-en-base-sources.zip",
-     "bytes": 1447405,
-     "sha256": "bd9905823b7645c3e7963d21b4cda3432e4c2fab0a387352221d64a69c2cd0e3",
+     "bytes": 1447424,
+     "sha256": "efeb3664d7fee80188d50951f4fbca0b664d5a815deb8bcceaedd5d530279ff0",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-en-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/06-noether-en-emendations-sources.zip",
-     "bytes": 1450631,
-     "sha256": "e5ecd8b0beb5e043e41bc378c85da209eb4bf66279bd781299c397b5a53b8736",
+     "bytes": 1450650,
+     "sha256": "c3e7cf10952c5becc4d5a19e189daf773d5216d6c59c000b50b242f90ded8f8f",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -200,7 +200,7 @@
     "name": "07-noether-en-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/07-noether-en-SHA256SUMS.txt",
     "bytes": 577,
-    "sha256": "91133412cacaca37ab8bca75ba5c18b8032bed283b7a1eb57fb940f9e776783b"
+    "sha256": "c9c9f013cf49196eff975997c64257f0f0edb54a352ae784fa75cb4773236079"
    },
    "translation_basis": "The README names German edition NOETH-DE-ED-0021 as the source of the inherited English text.",
    "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -287,16 +287,16 @@
     {
      "name": "03-noether-fr-texte-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/03-noether-fr-texte-base-sources.zip",
-     "bytes": 1280200,
-     "sha256": "eb68f6dbc05a82b7bbafaacc190c17073dc65c81d65a8078fb8ce40d9415061d",
+     "bytes": 1280253,
+     "sha256": "17e0568ce3c5242e4cf49057929f444058cd4731f257b48a00ee86c563582bef",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-fr-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/06-noether-fr-emendations-sources.zip",
-     "bytes": 1288022,
-     "sha256": "6c8398359b42276e68beae886ac02f3c2d0d5a2ad243b962af228a12e9e7c5b7",
+     "bytes": 1288073,
+     "sha256": "07fe227b8f01ce79612197cfa353e03de06a0bb27d3eccd7c87d7c4007b276db",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -306,7 +306,7 @@
     "name": "07-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/07-SHA256SUMS.txt",
     "bytes": 589,
-    "sha256": "c8cc0089386f45a6bd90cbb96b467ad1ffba603647d01dcdb1820120a04860ef"
+    "sha256": "789444340f97c012a2fa327785578c01fdc7c493b65109c4a9f38ea5fa2a51e6"
    },
    "translation_basis": "Source editions named in the README: French ED0014/v051 (release ed0014-v051-r1) and German ED0014/v051.",
    "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -359,52 +359,52 @@
     {
      "name": "01-noether-ko-base.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/01-noether-ko-base.pdf",
-     "bytes": 2786547,
-     "sha256": "dd5a9d5efc69493d8dd4b97b8cb7851c181ae780d6994680198c70377b11f0f1",
+     "bytes": 2785910,
+     "sha256": "e36c5fbd53fd32b596bbb20209afdbfba555870e0c1de2ff6e568953bfa11cd5",
      "layer": "base text",
      "format": "PDF",
-     "pages": 519
+     "pages": 518
     },
     {
      "name": "04-noether-ko-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/04-noether-ko-emendations.pdf",
-     "bytes": 2796912,
-     "sha256": "e0cffc3b1054e23869d01c58af1f8fcbd2bcd7ffd7da4bf82c222a6f998c40d4",
+     "bytes": 2796325,
+     "sha256": "c8f20b9a8adf370bfb6fb979e15fbc158ad06d6733f75255f7e10324852581e9",
      "layer": "text with emendations",
      "format": "PDF",
-     "pages": 525
+     "pages": 524
     }
    ],
    "sources": [
     {
      "name": "02-noether-ko-base.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/02-noether-ko-base.tex",
-     "bytes": 2150972,
-     "sha256": "702ebf1b5a4e697d98c3d5e985e7c769b455461f6a2e33fbd0caebccdef24bb7",
+     "bytes": 2150965,
+     "sha256": "86a712f7631b40d25a4bda4f12d127c175ed33bcb426cdab7f827f3f0e2e2c92",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-ko-emendations.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/05-noether-ko-emendations.tex",
-     "bytes": 2157384,
-     "sha256": "8d1a0ea64d0de0576bb240545e66c3717ce63fbd9f4d383f89ecc5dc7912aeb1",
+     "bytes": 2157377,
+     "sha256": "ba533e1668a0902fc97af2f34484e79c4369a1b7b2300dc420486e40a2c1a6a3",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-ko-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/03-noether-ko-base-sources.zip",
-     "bytes": 1147869,
-     "sha256": "0165e35278c98466516a8bffffbe584c2e030d653ac702758119ee481a6380c5",
+     "bytes": 1147819,
+     "sha256": "8c72562d0577a1e24cb4741787183041242f32eff2c1c87b4f8832f1eb400c72",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-ko-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/06-noether-ko-emendations-sources.zip",
-     "bytes": 1156853,
-     "sha256": "5957fa1bc2a6ef14e34bdf69343bc0c6ffeb66636c88586872d95e9422e5311c",
+     "bytes": 1156807,
+     "sha256": "e89fc00c6aecdaa208866114f07789f180530fd96c4bdea9f1c2a19397c57e30",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -414,7 +414,7 @@
     "name": "07-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/07-SHA256SUMS.txt",
     "bytes": 571,
-    "sha256": "2a9b34d3ca8c3d97d1223490c321dbb2b40ed5e4bc2f37d591d3c93fa2439dc6"
+    "sha256": "32efac704c6a8c7ed84d589cca1028e5567f893b91fd5cbfbee5b952685fb3d1"
    },
    "translation_basis": "The README names Korean v1.0.0 (2026-08-13, release v1.0.0) as the base; its German base was ED0011/v047.",
    "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -502,16 +502,16 @@
     {
      "name": "03-noether-zh-Hans-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/03-noether-zh-Hans-base-sources.zip",
-     "bytes": 70584074,
-     "sha256": "18d820fcec7acd2009d2ece136e9abd5cc388fd6383881e840817d0c32986aae",
+     "bytes": 70584069,
+     "sha256": "a0219f95bde86e8b31b6678bf08e45934fda446c99ba6c2876cb3b39347a3a8c",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-zh-Hans-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/06-noether-zh-Hans-emendations-sources.zip",
-     "bytes": 70592162,
-     "sha256": "28f663cd8ca108dd03e6606efb2bad1b01ce7a1af1fa3c2f58d5e8092b98b684",
+     "bytes": 70592160,
+     "sha256": "17a1b3a00285ebfbfe504490bddb628035e9ad43526c14bf9160b5f7c6438ca2",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -530,7 +530,7 @@
     "name": "07-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/07-SHA256SUMS.txt",
     "bytes": 723,
-    "sha256": "32e2d2c7c1c2603282a635dd7fda3b7c71c42c6b700337bcf988b7f7d13f3917"
+    "sha256": "50b807451337fb4078a22c67132969167218ed1cf2b46451a01855614ea0cd86"
    },
    "translation_basis": "The README names Simplified Chinese v1.0.0 (2026-08-14, release v1.0.0) as the base; its German base was ED0011/v047.",
    "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Compilation and script-conversion program: OpenAI Codex GPT-5.6 Sol at reasoning effort ultra, 12 August 2026. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -621,7 +621,7 @@
      "name": "03-noether-zh-Hant-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/03-noether-zh-Hant-base-sources.zip",
      "bytes": 1148573,
-     "sha256": "04ac62079721191a472a20c2c32122459ef8521073e4dfcd7feb1a481ae88a59",
+     "sha256": "c80206d14194bfa0604859146c0cf60208b221924c522ecc4cf45d2352f3869f",
      "layer": "base text",
      "format": "ZIP"
     },
@@ -629,7 +629,7 @@
      "name": "06-noether-zh-Hant-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/06-noether-zh-Hant-emendations-sources.zip",
      "bytes": 1156732,
-     "sha256": "79548d4d079c2edc293b037c98cae1f384dd8e13e45842ce5b601ec9ee6436b1",
+     "sha256": "773d72891314bb18c66db12bc6bbab73e8211f0569474a57218e7c37cc555e08",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -648,7 +648,7 @@
     "name": "07-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/07-SHA256SUMS.txt",
     "bytes": 723,
-    "sha256": "80c3924a21a763545eef2f323e6e1aa957ebe2c3969f7cc16274bdfb90024523"
+    "sha256": "2ddade2494b8285117435181ff72809d1c6dbe18cf312cd9da3dbd1366c228ec"
    },
    "translation_basis": "Generated from the Simplified Chinese text by the script-conversion program (opencc-python-reimplemented 0.1.7, s2t); vocabulary kept, no regional localization.",
    "authorship": "Program-generated Traditional-character form of the AI-translated Simplified Chinese text. Corrections and typesetting as for the Simplified Chinese edition; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -735,16 +735,16 @@
     {
      "name": "03-noether-es-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-es-2026-11-15-r2/03-noether-es-base-sources.zip",
-     "bytes": 1093681,
-     "sha256": "f25bc54f4685fd59dd2947240e5db815896837c86a5183660877413eeb230123",
+     "bytes": 1093702,
+     "sha256": "d910f16bc5f26e578e4e67d52c7296e7c99909990aca399e80e2fc6cfe162c56",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-es-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-es-2026-11-15-r2/06-noether-es-emendations-sources.zip",
-     "bytes": 1097179,
-     "sha256": "d0e7934a75f9fd9394bc73212e01282c2879b5f40beebce11e7d699b4901caec",
+     "bytes": 1097198,
+     "sha256": "6b7f6ed6e97e7f76f6a838b403bcc58d5fd28cf21c9d8873ff8ac1fb654a8d7d",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -754,7 +754,7 @@
     "name": "07-noether-es-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-es-2026-11-15-r2/07-noether-es-SHA256SUMS.txt",
     "bytes": 577,
-    "sha256": "a0e2e06c334f1e08058aee8968f543ba5c9b4fc92bba4d354ef9e98bfe234b5c"
+    "sha256": "93baa385cb6a2ea5717a977147aa8fb3b7964199e006e8f805712bacb24ac42f"
    },
    "translation_basis": "Not named in the README.",
    "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -845,16 +845,16 @@
     {
      "name": "03-noether-ru-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/03-noether-ru-base-sources.zip",
-     "bytes": 1317590,
-     "sha256": "1a2705f877c1149e6b5fd8b5a1fbf3c880c5b626283a63455bb85a5b0a8c3b41",
+     "bytes": 1317616,
+     "sha256": "5d63dfc64a3203640af02a81066e92079d650205cc984e0e88787ed03f2739f9",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-ru-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/06-noether-ru-emendations-sources.zip",
-     "bytes": 1321872,
-     "sha256": "8e17d7bc8c3c1559d231749d6aac59ba4055c33654df36779ad92d5870790546",
+     "bytes": 1321897,
+     "sha256": "d6a532b694b84e2c67d7bb25a9161a810d3dbf3f773e8d2814ec728d20d4e4c4",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -864,7 +864,7 @@
     "name": "07-noether-ru-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/07-noether-ru-SHA256SUMS.txt",
     "bytes": 577,
-    "sha256": "caf1a40f11c16984724f6f1f6259973735276a48d63a4788ac2d3201fbbf26c4"
+    "sha256": "e830d31460f86c000c2489f16f6ac327e083f952523cc98188d4cf41ebe3feca"
    },
    "translation_basis": "Not named in the README.",
    "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -955,16 +955,16 @@
     {
      "name": "03-noether-uk-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-uk/releases/download/noether-uk-2026-11-15-r2/03-noether-uk-base-sources.zip",
-     "bytes": 1287842,
-     "sha256": "2be37242c7225202b83540733a92af78967a3b7d442a87e49d917d37f172ff16",
+     "bytes": 1287883,
+     "sha256": "413aa540f093936ae497476e62e6b9bb143aaa1acbfff552c3a4ebb10f6a7743",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-uk-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-uk/releases/download/noether-uk-2026-11-15-r2/06-noether-uk-emendations-sources.zip",
-     "bytes": 1292056,
-     "sha256": "83a0e8c2cd994ea2a0976d0aa743f51f3ff87a2504aceaa0faa67e7c14564b0c",
+     "bytes": 1292100,
+     "sha256": "ce5ac1d0b37772cd487ccd86d903fc1ac606c65dedaee2c7e9827db879c514eb",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -974,7 +974,7 @@
     "name": "07-noether-uk-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-uk/releases/download/noether-uk-2026-11-15-r2/07-noether-uk-SHA256SUMS.txt",
     "bytes": 577,
-    "sha256": "af6996786d44c4d87a160149f6f1d5e5422e2f0635a5c5332f161dd328e74df9"
+    "sha256": "132c6695803529ba400242c11870574092fdcc25a2eaa80f763e0bfcef1cfa65"
    },
    "translation_basis": "Not named in the README.",
    "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -1065,16 +1065,16 @@
     {
      "name": "03-noether-isv-Latn-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/03-noether-isv-Latn-base-sources.zip",
-     "bytes": 1117622,
-     "sha256": "c73e323316e1f63d4d367548e8093766b3d54368a77cb31441cb3c119c905231",
+     "bytes": 1117681,
+     "sha256": "516417e79c3bd9ba6ccef86f0f76c674a1ea028032d14a980dcba88d1b4e107b",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-isv-Latn-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/06-noether-isv-Latn-emendations-sources.zip",
-     "bytes": 1121438,
-     "sha256": "ae0eeb491fac7e58f6a73d47eab7655ebaf06d961cc5e284229e01e95a2e0324",
+     "bytes": 1121498,
+     "sha256": "d32e155b2c60aeb04917d030e5d745e664c9265c7213f138294384eecdebf78d",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -1084,7 +1084,7 @@
     "name": "07-noether-isv-Latn-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/07-noether-isv-Latn-SHA256SUMS.txt",
     "bytes": 613,
-    "sha256": "cf7a2dc0542f134fb84bfc42875263fe8c72fdd5751f54a969ce63f4f9cfffcf"
+    "sha256": "213399e504d71b0f689350d77ff59131e0f3a42c5a2f79cc059475d438d3b062"
    },
    "translation_basis": "Not named in the README.",
    "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -1175,16 +1175,16 @@
     {
      "name": "03-noether-isv-Cyrl-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/03-noether-isv-Cyrl-base-sources.zip",
-     "bytes": 1279557,
-     "sha256": "a4950be3d0f857b2fd896bcb79d8af62528131977d5bbd1bed59d6f7604771b3",
+     "bytes": 1279626,
+     "sha256": "ff7eb7683afa4c4352452cbc9279813080aa9c3c735a2e6f1d9e1ef49c233670",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-isv-Cyrl-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/06-noether-isv-Cyrl-emendations-sources.zip",
-     "bytes": 1283842,
-     "sha256": "484fe4fce8229e4a8f00665e0940358285fe7fea631bfc4e5d1151365f816780",
+     "bytes": 1283910,
+     "sha256": "8cd80ca8badd7963193480f227fdbf2cb71e60e860702f5acea246a5167632cf",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -1194,7 +1194,7 @@
     "name": "07-noether-isv-Cyrl-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/07-noether-isv-Cyrl-SHA256SUMS.txt",
     "bytes": 613,
-    "sha256": "719622dffc6bce4127e63ff7d3bba9c58e37457a1ada26423e4ea71185807c16"
+    "sha256": "faf58a45a6b49b7af906757132a356f0ffcf9e866ffd5d40eedaee4383993399"
    },
    "translation_basis": "Cyrillic-script form of the Interslavic text.",
    "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Cyrillic-script form of the Interslavic text. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -1283,16 +1283,16 @@
     {
      "name": "03-noether-ja-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/03-noether-ja-base-sources.zip",
-     "bytes": 1094838,
-     "sha256": "8d2842341a7b7aef3dc7c7132f9896f96b89bcf8b40cd8794385ffdb9c0fd988",
+     "bytes": 1094867,
+     "sha256": "12dbc951d5c04e2ba30bf31b94ef1eb82277877d705aed274f1d60f7746259e8",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-ja-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/06-noether-ja-emendations-sources.zip",
-     "bytes": 1098690,
-     "sha256": "7ef33b855ba34f93bcaa39bb8810e6a467410fb5a7f19561a17ed29f9adc57e3",
+     "bytes": 1098721,
+     "sha256": "6e6443664fd213ee3828ae66d6332cace5109d86a79cad9608812938933115b2",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -1302,7 +1302,7 @@
     "name": "07-noether-ja-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/07-noether-ja-SHA256SUMS.txt",
     "bytes": 577,
-    "sha256": "eba2ea124582b3580beb4843656b1c95edd25512816674a81a92b522ac40d7ff"
+    "sha256": "98cccdce3bacab64bae2bb9c6fa4be74b57953798566411e1750e218e432f668"
    },
    "translation_basis": "The README names Japanese 2026-08-13 r10 (release ja-r10-20260813) and German ED0014/v051.",
    "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
