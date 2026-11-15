@@ -88,7 +88,7 @@
     }
    ],
    "working_archive": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/sources/noether",
-   "authorship": "AI-transcribed LaTeX text of the original printings (German editions NOETH-DE-ED-0001 to ED-0040). Every page compared with the printed originals and corrected: Claude Opus 5.5 (Anthropic), 26 October 2026.",
+   "authorship": "AI-transcribed LaTeX text of the original printings (German editions NOETH-DE-ED-0001 to ED-0040). Every page compared with the printed originals and corrected: Claude Opus 5.5 at effort max (Anthropic), 26 October 2026.",
    "rights": "Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced transcription, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "limitations": [
     "The PDFs have no bookmarks (outline)."
@@ -203,7 +203,7 @@
     "sha256": "91133412cacaca37ab8bca75ba5c18b8032bed283b7a1eb57fb940f9e776783b"
    },
    "translation_basis": "The README names German edition NOETH-DE-ED-0021 as the source of the inherited English text.",
-   "authorship": "AI-translated. Translation: OpenAI Codex (model not recorded). Corrections and typesetting: OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-en/releases/tag/noether-en-2026-10-27-r3",
@@ -219,8 +219,8 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "OpenAI Codex (model not recorded)",
-    "corrections_and_typesetting": "OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026"
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
@@ -309,7 +309,7 @@
     "sha256": "c8cc0089386f45a6bd90cbb96b467ad1ffba603647d01dcdb1820120a04860ef"
    },
    "translation_basis": "Source editions named in the README: French ED0014/v051 (release ed0014-v051-r1) and German ED0014/v051.",
-   "authorship": "AI-translated. Translation: OpenAI Codex (model not recorded). Corrections and typesetting: OpenAI Codex (GPT-6 Astra, Ultra), October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-fr/releases/tag/noether-fr-2026-10-27-r3",
@@ -327,8 +327,8 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "OpenAI Codex (model not recorded)",
-    "corrections_and_typesetting": "OpenAI Codex (GPT-6 Astra, Ultra), October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026"
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
@@ -417,7 +417,7 @@
     "sha256": "2a9b34d3ca8c3d97d1223490c321dbb2b40ed5e4bc2f37d591d3c93fa2439dc6"
    },
    "translation_basis": "The README names Korean v1.0.0 (2026-08-13, release v1.0.0) as the base; its German base was ED0011/v047.",
-   "authorship": "AI-translated. Translation: OpenAI Codex (model not recorded). Corrections and typesetting: OpenAI Codex (GPT-6 Astra, Ultra), October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-ko/releases/tag/noether-ko-2026-10-27-r3",
@@ -434,8 +434,8 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "OpenAI Codex (model not recorded)",
-    "corrections_and_typesetting": "OpenAI Codex (GPT-6 Astra, Ultra), October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026"
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
@@ -533,7 +533,7 @@
     "sha256": "32e2d2c7c1c2603282a635dd7fda3b7c71c42c6b700337bcf988b7f7d13f3917"
    },
    "translation_basis": "The README names Simplified Chinese v1.0.0 (2026-08-14, release v1.0.0) as the base; its German base was ED0011/v047.",
-   "authorship": "AI-translated. Translation: OpenAI Codex (model not recorded). Compilation and script-conversion program: OpenAI Codex (GPT-5.6 Sol, Ultra), 12 August 2026. Corrections and typesetting: OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Compilation and script-conversion program: OpenAI Codex GPT-5.6 Sol at reasoning effort ultra, 12 August 2026. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/tag/noether-zh-Hans-2026-10-27-r3",
@@ -551,9 +551,9 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "OpenAI Codex (model not recorded)",
-    "corrections_and_typesetting": "OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026",
-    "other": "Compilation and script-conversion program: OpenAI Codex (GPT-5.6 Sol, Ultra), 12 August 2026"
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026",
+    "other": "Compilation and script-conversion program: OpenAI Codex GPT-5.6 Sol at reasoning effort ultra, 12 August 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
@@ -757,7 +757,7 @@
     "sha256": "a0e2e06c334f1e08058aee8968f543ba5c9b4fc92bba4d354ef9e98bfe234b5c"
    },
    "translation_basis": "Not named in the README.",
-   "authorship": "AI-translated. Translation: OpenAI Codex (model not recorded). Corrections and typesetting: OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/noether-es-2026-10-27-r3",
@@ -777,8 +777,8 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "OpenAI Codex (model not recorded)",
-    "corrections_and_typesetting": "OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026"
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
@@ -867,7 +867,7 @@
     "sha256": "caf1a40f11c16984724f6f1f6259973735276a48d63a4788ac2d3201fbbf26c4"
    },
    "translation_basis": "Not named in the README.",
-   "authorship": "AI-translated. Translation: OpenAI Codex (model not recorded). Corrections and typesetting: OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-ru/releases/tag/noether-ru-2026-10-27-r3",
@@ -887,8 +887,8 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "OpenAI Codex (model not recorded)",
-    "corrections_and_typesetting": "OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026"
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
@@ -977,7 +977,7 @@
     "sha256": "af6996786d44c4d87a160149f6f1d5e5422e2f0635a5c5332f161dd328e74df9"
    },
    "translation_basis": "Not named in the README.",
-   "authorship": "AI-translated. Translation: OpenAI Codex (model not recorded). Corrections and typesetting: OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-uk/releases/tag/noether-uk-2026-10-27-r3",
@@ -997,8 +997,8 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "OpenAI Codex (model not recorded)",
-    "corrections_and_typesetting": "OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026"
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
@@ -1087,7 +1087,7 @@
     "sha256": "cf7a2dc0542f134fb84bfc42875263fe8c72fdd5751f54a969ce63f4f9cfffcf"
    },
    "translation_basis": "Not named in the README.",
-   "authorship": "AI-translated. Translation: OpenAI Codex (model not recorded). Corrections and typesetting: OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-isv/releases/tag/noether-isv-2026-10-27-r3",
@@ -1107,8 +1107,8 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "OpenAI Codex (model not recorded)",
-    "corrections_and_typesetting": "OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026"
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
@@ -1197,7 +1197,7 @@
     "sha256": "719622dffc6bce4127e63ff7d3bba9c58e37457a1ada26423e4ea71185807c16"
    },
    "translation_basis": "Cyrillic-script form of the Interslavic text.",
-   "authorship": "AI-translated. Translation: OpenAI Codex (model not recorded). Cyrillic-script form of the Interslavic text. Corrections and typesetting: OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Cyrillic-script form of the Interslavic text. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-isv/releases/tag/noether-isv-2026-10-27-r3",
@@ -1214,8 +1214,8 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "OpenAI Codex (model not recorded)",
-    "corrections_and_typesetting": "OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026",
     "other": "Cyrillic-script form of the Interslavic text"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
@@ -1305,7 +1305,7 @@
     "sha256": "eba2ea124582b3580beb4843656b1c95edd25512816674a81a92b522ac40d7ff"
    },
    "translation_basis": "The README names Japanese 2026-08-13 r10 (release ja-r10-20260813) and German ED0014/v051.",
-   "authorship": "AI-translated. Translation: OpenAI Codex (model not recorded). Corrections and typesetting: OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-ja/releases/tag/noether-ja-2026-10-27-r3",
@@ -1325,8 +1325,8 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "OpenAI Codex (model not recorded)",
-    "corrections_and_typesetting": "OpenAI Codex (GPT-6 Astra, Ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic), 26–27 October 2026"
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
@@ -1383,14 +1383,14 @@
      "sha256": "08e811e764c6cdebc0d115bf9211c252f78a6139a494470796fc615f819f1bf7"
     }
    ],
-   "authorship": "AI-translated. Translation: OpenAI Codex (model not recorded). Corrections and typesetting: OpenAI Codex (GPT-6 Astra, Ultra).",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "limitations": [
     "No PDF is published for this partial translation."
    ],
    "production": {
-    "translation": "OpenAI Codex (model not recorded)",
-    "corrections_and_typesetting": "OpenAI Codex (GPT-6 Astra, Ultra)"
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
@@ -1447,14 +1447,14 @@
      "sha256": "f2afc408bd8fe5c0281dfa308d360bc424f5eabb319757def95bbba7c4ee3e14"
     }
    ],
-   "authorship": "AI-translated. Translation: OpenAI Codex (model not recorded). Corrections and typesetting: OpenAI Codex (GPT-6 Astra, Ultra).",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "limitations": [
     "No PDF is published for this partial translation."
    ],
    "production": {
-    "translation": "OpenAI Codex (model not recorded)",
-    "corrections_and_typesetting": "OpenAI Codex (GPT-6 Astra, Ultra)"
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
@@ -1504,14 +1504,14 @@
      "sha256": "4f7b663fe1646e8c7e18ffb9c3eec0dc5d0ad5fbb2b3a1f39ef915d19fc1baa5"
     }
    ],
-   "authorship": "AI-translated. Translation: OpenAI Codex (model not recorded). Corrections and typesetting: OpenAI Codex (GPT-6 Astra, Ultra).",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "limitations": [
     "No PDF is published for this partial translation."
    ],
    "production": {
-    "translation": "OpenAI Codex (model not recorded)",
-    "corrections_and_typesetting": "OpenAI Codex (GPT-6 Astra, Ultra)"
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
@@ -1553,14 +1553,14 @@
      "sha256": "bef53fe40d9356e1260412050561e845dfbfe162240d3c897daced0aeb1e55b7"
     }
    ],
-   "authorship": "AI-translated. Translation: OpenAI Codex (model not recorded). Source preparation: OpenAI Codex (GPT-6 Astra, Ultra).",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Source preparation: OpenAI Codex GPT-6 Astra at reasoning effort ultra.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "limitations": [
     "No PDF is published for this partial translation."
    ],
    "production": {
-    "translation": "OpenAI Codex (model not recorded)",
-    "corrections_and_typesetting": "Source preparation: OpenAI Codex (GPT-6 Astra, Ultra)"
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "corrections_and_typesetting": "Source preparation: OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
@@ -1602,14 +1602,14 @@
      "sha256": "fac9ce97b79d0907e3950f4267bcb234d543943cc4bfc274eb18c57f62c2c963"
     }
    ],
-   "authorship": "AI-translated. Translation: OpenAI Codex (model not recorded). Source preparation: OpenAI Codex (GPT-6 Astra, Ultra).",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Source preparation: OpenAI Codex GPT-6 Astra at reasoning effort ultra.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "limitations": [
     "No PDF is published for this partial translation."
    ],
    "production": {
-    "translation": "OpenAI Codex (model not recorded)",
-    "corrections_and_typesetting": "Source preparation: OpenAI Codex (GPT-6 Astra, Ultra)"
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "corrections_and_typesetting": "Source preparation: OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   }
