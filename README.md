@@ -42,7 +42,7 @@ built against some of these failures; the figures below are the measured ones fr
 **The rounds, with the models and their settings**
 1. **First pass (July and August 2026; first releases 13-22 August).** The German text was transcribed by AI from the printed originals (German
    editions NOETH-DE-ED-0001 to ED-0040) and translated into each language with the Codex workflow, while we were still
-   learning it: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. The Chinese compilation
+   learning it: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). The Chinese compilation
    and script-conversion program: OpenAI Codex GPT-5.6 Sol at reasoning effort ultra (12 August 2026).
 2. **Corrections and typesetting, 23-24 October 2026:** OpenAI Codex GPT-6 Astra at reasoning effort ultra.
 3. **The German against the printed pages, 26 October 2026.** The German text was sent page by page, with the page
@@ -121,22 +121,22 @@ All translations listed here are AI-translated.
 
 | Edition | Translation | Corrections and typesetting |
 |---|---|---|
-| English | OpenAI Codex (mostly GPT-5.6 Sol at reasoning effort ultra, by the user's account) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
-| French | OpenAI Codex (mostly GPT-5.6 Sol at reasoning effort ultra, by the user's account) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
-| Korean | OpenAI Codex (mostly GPT-5.6 Sol at reasoning effort ultra, by the user's account) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
-| Chinese, Simplified | OpenAI Codex (mostly GPT-5.6 Sol at reasoning effort ultra, by the user's account) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026. Compilation and script-conversion program: OpenAI Codex (GPT-5.6 Sol, reasoning effort ultra), 12 August 2026 |
+| English | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
+| French | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
+| Korean | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
+| Chinese, Simplified | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026. Compilation and script-conversion program: OpenAI Codex (GPT-5.6 Sol, reasoning effort ultra), 12 August 2026 |
 | Chinese, Traditional characters | Generated from the Simplified Chinese text (opencc-python-reimplemented 0.1.7, s2t) | As for the Simplified Chinese edition |
-| Spanish | OpenAI Codex (mostly GPT-5.6 Sol at reasoning effort ultra, by the user's account) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
-| Russian | OpenAI Codex (mostly GPT-5.6 Sol at reasoning effort ultra, by the user's account) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
-| Ukrainian | OpenAI Codex (mostly GPT-5.6 Sol at reasoning effort ultra, by the user's account) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
-| Interslavic, Latin script | OpenAI Codex (mostly GPT-5.6 Sol at reasoning effort ultra, by the user's account) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
-| Interslavic, Cyrillic script | Cyrillic-script form of the Interslavic text; OpenAI Codex (mostly GPT-5.6 Sol at reasoning effort ultra, by the user's account) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
-| Japanese | OpenAI Codex (mostly GPT-5.6 Sol at reasoning effort ultra, by the user's account) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
-| Arabic | OpenAI Codex (mostly GPT-5.6 Sol at reasoning effort ultra, by the user's account) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra) |
-| Persian | OpenAI Codex (mostly GPT-5.6 Sol at reasoning effort ultra, by the user's account) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra) |
-| Indonesian | OpenAI Codex (mostly GPT-5.6 Sol at reasoning effort ultra, by the user's account) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra) |
-| Turkish | OpenAI Codex (mostly GPT-5.6 Sol at reasoning effort ultra, by the user's account) | Source preparation: OpenAI Codex (GPT-6 Astra, reasoning effort ultra) |
-| Vietnamese | OpenAI Codex (mostly GPT-5.6 Sol at reasoning effort ultra, by the user's account) | Source preparation: OpenAI Codex (GPT-6 Astra, reasoning effort ultra) |
+| Spanish | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
+| Russian | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
+| Ukrainian | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
+| Interslavic, Latin script | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
+| Interslavic, Cyrillic script | Cyrillic-script form of the Interslavic text; mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
+| Japanese | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra), 23–24 October 2026; Claude Opus 5.5 (Anthropic, effort max), 26–27 October 2026 |
+| Arabic | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra) |
+| Persian | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra) |
+| Indonesian | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra) |
+| Turkish | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | Source preparation: OpenAI Codex (GPT-6 Astra, reasoning effort ultra) |
+| Vietnamese | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | Source preparation: OpenAI Codex (GPT-6 Astra, reasoning effort ultra) |
 
 ## Rights
 

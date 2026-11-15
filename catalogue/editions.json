@@ -1,6 +1,6 @@
 {
  "schema": "noether-translations-catalogue/1.0.0",
- "generated_utc": "2026-11-15T16:16:43+00:00",
+ "generated_utc": "2026-11-15T17:03:37+00:00",
  "corpus": {
   "author": "Emmy Noether (1882-1935)",
   "contents": "Papers 1-43; the lectures \"Algebra der hyperkomplexen Größen\" (winter semester 1929/30) written up by M. Deuring; H. Kapferer's paper with its supplement written jointly with E. Noether; bibliography and the lists of short communications, book reviews and books produced with Emmy Noether's participation.",
@@ -145,8 +145,8 @@
     {
      "name": "01-noether-en-base.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/01-noether-en-base.pdf",
-     "bytes": 2654382,
-     "sha256": "fabd762cecd678c390a051f0ec0cba2bd780b712f1be6ccdbe336485a043c35b",
+     "bytes": 2654393,
+     "sha256": "2d639a6304d506674b6c9e22e94a940cd92a166130e41a82a35502ea49dbe23d",
      "layer": "base text",
      "format": "PDF",
      "pages": 463
@@ -154,8 +154,8 @@
     {
      "name": "04-noether-en-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/04-noether-en-emendations.pdf",
-     "bytes": 2664136,
-     "sha256": "520289b5e60b441ba23e26e066260fc5fc2916c9773356e0a5fa8d36c1547840",
+     "bytes": 2664200,
+     "sha256": "92983fc7c57b0c3a25049e45832d354f8691e5f945b06d7fe9858bea1c4d7da9",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 468
@@ -165,32 +165,32 @@
     {
      "name": "02-noether-en-base.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/02-noether-en-base.tex",
-     "bytes": 2888541,
-     "sha256": "2984598170b90742d12b547bc3ee708d46e89a86391044d457d0453584e3fbf0",
+     "bytes": 2888533,
+     "sha256": "96c9625560b7f8b5aab6b202fb1ef929bfa05670dd7f57d50aee19f0bd9e4bcc",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-en-emendations.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/05-noether-en-emendations.tex",
-     "bytes": 2894465,
-     "sha256": "0b32b66ebe7df02ef4c8936dae79d4215849db23e9857e437fd9a1d0e906a3e0",
+     "bytes": 2894507,
+     "sha256": "8452bdf6cfdd754aa556d0d832c8a6755b1571711fff4e642b8930e709d5b769",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-en-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/03-noether-en-base-sources.zip",
-     "bytes": 1447424,
-     "sha256": "efeb3664d7fee80188d50951f4fbca0b664d5a815deb8bcceaedd5d530279ff0",
+     "bytes": 1447396,
+     "sha256": "80e120f0c263f200ace3dcaa6953d744e68d56fde8783aed28650682c62ff88b",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-en-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/06-noether-en-emendations-sources.zip",
-     "bytes": 1450650,
-     "sha256": "c3e7cf10952c5becc4d5a19e189daf773d5216d6c59c000b50b242f90ded8f8f",
+     "bytes": 1450637,
+     "sha256": "885fb46236d083fc889be9f0997e69fccb17916828b4e8d940cce8527180d523",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -200,10 +200,10 @@
     "name": "07-noether-en-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/07-noether-en-SHA256SUMS.txt",
     "bytes": 577,
-    "sha256": "c9c9f013cf49196eff975997c64257f0f0edb54a352ae784fa75cb4773236079"
+    "sha256": "67a4bac3627eda0bd0d95d640276118b43bc101ec5133288938a359f75a32a95"
    },
    "translation_basis": "The README names German edition NOETH-DE-ED-0021 as the source of the inherited English text.",
-   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-en/releases/tag/noether-en-2026-10-27-r3",
@@ -219,7 +219,7 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
@@ -251,8 +251,8 @@
     {
      "name": "01-noether-fr-texte-base.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/01-noether-fr-texte-base.pdf",
-     "bytes": 4371739,
-     "sha256": "13036e4911b264952a42dfcf64192795429bd5d6ac9ceb12b19aabb4235fdecd",
+     "bytes": 4371747,
+     "sha256": "1b1af38f6ab9d38f85895fe8e0ccff7d07e72ac5d72d0bf7aa00e80a2fcd3fa3",
      "layer": "base text",
      "format": "PDF",
      "pages": 496
@@ -260,8 +260,8 @@
     {
      "name": "04-noether-fr-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/04-noether-fr-emendations.pdf",
-     "bytes": 4392657,
-     "sha256": "3b04b2022af99da5b9e139f52b51535f6ae8c32e9ca603f7f15bfefe22f686fb",
+     "bytes": 4392667,
+     "sha256": "0e513dafc54364b9d1619aafb494940cb138e79fe8fb8c5e61d61a47d06277a2",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 501
@@ -271,32 +271,32 @@
     {
      "name": "02-noether-fr-texte-base.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/02-noether-fr-texte-base.tex",
-     "bytes": 2299846,
-     "sha256": "6ca13740b3f77a8b6f94e9cd52011c3682025bffc411a5cb4385579075d2c808",
+     "bytes": 2299855,
+     "sha256": "d49e5e7d2a6e7e41cfbff02109958d5bea1f43d634476e65de41e5a08f3c4ad9",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-fr-emendations.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/05-noether-fr-emendations.tex",
-     "bytes": 2306400,
-     "sha256": "fa5d6ca718c999722ccbf6c319b4843f39c6de98a0e2502b088d616cc3fbda84",
+     "bytes": 2306409,
+     "sha256": "b71b3a143b35a4bb83f055da959c853ed3a3d84734200187f617b5965b12c153",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-fr-texte-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/03-noether-fr-texte-base-sources.zip",
-     "bytes": 1280253,
-     "sha256": "17e0568ce3c5242e4cf49057929f444058cd4731f257b48a00ee86c563582bef",
+     "bytes": 1280257,
+     "sha256": "054be43409c586ba5d0d2d1577aa407a762f93e6e2e43b360fc6ec9d98623bb8",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-fr-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/06-noether-fr-emendations-sources.zip",
-     "bytes": 1288073,
-     "sha256": "07fe227b8f01ce79612197cfa353e03de06a0bb27d3eccd7c87d7c4007b276db",
+     "bytes": 1288071,
+     "sha256": "fc6d3942d71db2f04194cb142e3247a470eaace7dd35215280a6b7bb623b5a77",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -306,10 +306,10 @@
     "name": "07-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/07-SHA256SUMS.txt",
     "bytes": 589,
-    "sha256": "789444340f97c012a2fa327785578c01fdc7c493b65109c4a9f38ea5fa2a51e6"
+    "sha256": "7f084ec175381385b9970e2534f869753bcd8a0623eab88587ba330ea0d8b451"
    },
    "translation_basis": "Source editions named in the README: French ED0014/v051 (release ed0014-v051-r1) and German ED0014/v051.",
-   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-fr/releases/tag/noether-fr-2026-10-27-r3",
@@ -327,7 +327,7 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
@@ -359,8 +359,8 @@
     {
      "name": "01-noether-ko-base.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/01-noether-ko-base.pdf",
-     "bytes": 2785910,
-     "sha256": "e36c5fbd53fd32b596bbb20209afdbfba555870e0c1de2ff6e568953bfa11cd5",
+     "bytes": 2785936,
+     "sha256": "4c90f641bfdd13f587ed964015fc12ca695995bf86df19887c893e67d9abfce2",
      "layer": "base text",
      "format": "PDF",
      "pages": 518
@@ -368,8 +368,8 @@
     {
      "name": "04-noether-ko-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/04-noether-ko-emendations.pdf",
-     "bytes": 2796325,
-     "sha256": "c8f20b9a8adf370bfb6fb979e15fbc158ad06d6733f75255f7e10324852581e9",
+     "bytes": 2796345,
+     "sha256": "512bb8c348834a77dc8847bbaf2ab8375888664a7a9619b929cabdd84df0bb14",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 524
@@ -379,32 +379,32 @@
     {
      "name": "02-noether-ko-base.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/02-noether-ko-base.tex",
-     "bytes": 2150965,
-     "sha256": "86a712f7631b40d25a4bda4f12d127c175ed33bcb426cdab7f827f3f0e2e2c92",
+     "bytes": 2150970,
+     "sha256": "95a435011e82ef069f6952b5d168ccc77ef35f29a672527f61ca04ac258fe7ea",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-ko-emendations.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/05-noether-ko-emendations.tex",
-     "bytes": 2157377,
-     "sha256": "ba533e1668a0902fc97af2f34484e79c4369a1b7b2300dc420486e40a2c1a6a3",
+     "bytes": 2157382,
+     "sha256": "2e5301c484a5322a3c43d461656b3d032d05770bceb599a2a1398957eb04dce7",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-ko-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/03-noether-ko-base-sources.zip",
-     "bytes": 1147819,
-     "sha256": "8c72562d0577a1e24cb4741787183041242f32eff2c1c87b4f8832f1eb400c72",
+     "bytes": 1147788,
+     "sha256": "789eca1ec79df657d8a5d0e75c6bf5a8c9b20c816d80a79f28f0e781c384ab8d",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-ko-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/06-noether-ko-emendations-sources.zip",
-     "bytes": 1156807,
-     "sha256": "e89fc00c6aecdaa208866114f07789f180530fd96c4bdea9f1c2a19397c57e30",
+     "bytes": 1156767,
+     "sha256": "e32a5804ef43c645ac16d2fee10c59b9024e71f5528a367649b8744c9fb19562",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -414,10 +414,10 @@
     "name": "07-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/07-SHA256SUMS.txt",
     "bytes": 571,
-    "sha256": "32efac704c6a8c7ed84d589cca1028e5567f893b91fd5cbfbee5b952685fb3d1"
+    "sha256": "f0b39b00cb2484d19ea2140fcb3a6747e3c67f10c85e5e4e6ab34ff99651aad9"
    },
    "translation_basis": "The README names Korean v1.0.0 (2026-08-13, release v1.0.0) as the base; its German base was ED0011/v047.",
-   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-ko/releases/tag/noether-ko-2026-10-27-r3",
@@ -434,7 +434,7 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
@@ -466,8 +466,8 @@
     {
      "name": "01-noether-zh-Hans-base.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/01-noether-zh-Hans-base.pdf",
-     "bytes": 2595393,
-     "sha256": "713ddb9cd683c96b163de36695ce40d4227e5222db73df490385399de22363a5",
+     "bytes": 2595616,
+     "sha256": "6ef7c1634128d3a77cb0b0a1def95b5f83ef62d6534f7272a5914961bd4b9ede",
      "layer": "base text",
      "format": "PDF",
      "pages": 426
@@ -475,8 +475,8 @@
     {
      "name": "04-noether-zh-Hans-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/04-noether-zh-Hans-emendations.pdf",
-     "bytes": 2606290,
-     "sha256": "5e1baa20132b5f40854667e861ab16cf252a90ab46758aa3e89038b6a166bd75",
+     "bytes": 2606496,
+     "sha256": "12f6b7f0ae6cc3df7c0fa92c843d58de6d5eac3bf40e20fd43e70831026aa491",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 431
@@ -486,32 +486,32 @@
     {
      "name": "02-noether-zh-Hans-base.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/02-noether-zh-Hans-base.tex",
-     "bytes": 1889502,
-     "sha256": "eb31e6f29ee6469864cded22ee2d03bcc139498972b661773de497f7944154a0",
+     "bytes": 1889576,
+     "sha256": "9e2547c1aaf215e13a5e2173346d1919706fc1994c76934f290331562dfd7047",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-zh-Hans-emendations.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/05-noether-zh-Hans-emendations.tex",
-     "bytes": 1895027,
-     "sha256": "f6afa098c62d180cd1272a87dffed663009e4d9c9c5f8b280792140ee9ee9009",
+     "bytes": 1895101,
+     "sha256": "82d6a9076ceb52906046f9c5495ef9437f3c08bffa142c880e45057bd03a60b2",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-zh-Hans-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/03-noether-zh-Hans-base-sources.zip",
-     "bytes": 70584069,
-     "sha256": "a0219f95bde86e8b31b6678bf08e45934fda446c99ba6c2876cb3b39347a3a8c",
+     "bytes": 70583984,
+     "sha256": "667fe1188ed9510873fb57daade30cbf20be90494a7869738c35f72a6ea525e3",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-zh-Hans-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/06-noether-zh-Hans-emendations-sources.zip",
-     "bytes": 70592160,
-     "sha256": "17a1b3a00285ebfbfe504490bddb628035e9ad43526c14bf9160b5f7c6438ca2",
+     "bytes": 70592075,
+     "sha256": "49a4efad594373c2af4bd53574449423a011c224be1920db009e1ac955f07f32",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -530,10 +530,10 @@
     "name": "07-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/07-SHA256SUMS.txt",
     "bytes": 723,
-    "sha256": "50b807451337fb4078a22c67132969167218ed1cf2b46451a01855614ea0cd86"
+    "sha256": "18878219a09667a9271c4a25e0f551476adb256bbb3c08232791d3f48c76dcfe"
    },
    "translation_basis": "The README names Simplified Chinese v1.0.0 (2026-08-14, release v1.0.0) as the base; its German base was ED0011/v047.",
-   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Compilation and script-conversion program: OpenAI Codex GPT-5.6 Sol at reasoning effort ultra, 12 August 2026. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Compilation and script-conversion program: OpenAI Codex GPT-5.6 Sol at reasoning effort ultra, 12 August 2026. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/tag/noether-zh-Hans-2026-10-27-r3",
@@ -551,7 +551,7 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026",
     "other": "Compilation and script-conversion program: OpenAI Codex GPT-5.6 Sol at reasoning effort ultra, 12 August 2026"
    },
@@ -584,8 +584,8 @@
     {
      "name": "01-noether-zh-Hant-base.pdf",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/01-noether-zh-Hant-base.pdf",
-     "bytes": 3205938,
-     "sha256": "651760abbb4954605a36b04c1e3b73b59128e458965ba45340e6ef84cf336e8d",
+     "bytes": 3206043,
+     "sha256": "b3fbdb16e3c8ea495d349bf63bf0e7f152c301b3c575f63774e526fb40014d4d",
      "layer": "base text",
      "format": "PDF",
      "pages": 426
@@ -593,8 +593,8 @@
     {
      "name": "04-noether-zh-Hant-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/04-noether-zh-Hant-emendations.pdf",
-     "bytes": 3217410,
-     "sha256": "db9820c8abd0481907e2a6d3b41efe14a01629bd1d312c8d4cbfd46ae2966ae4",
+     "bytes": 3217515,
+     "sha256": "3afd12ff1d9c656c1421bbb23ae312ace2eadb6fe42275902f73cb57d3e47218",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 431
@@ -604,32 +604,32 @@
     {
      "name": "02-noether-zh-Hant-base.tex",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/02-noether-zh-Hant-base.tex",
-     "bytes": 1889600,
-     "sha256": "86e37f975f9b4f62de596432cfa3440ca98ed38a9b8d94d08454cead3fb4d4ac",
+     "bytes": 1889674,
+     "sha256": "992be6a7511360634128f9cf7d6a0d7d9cce9f732d6cb1c4c3f04e12d9b73485",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-zh-Hant-emendations.tex",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/05-noether-zh-Hant-emendations.tex",
-     "bytes": 1895128,
-     "sha256": "fab430955c0f93f8b17e420de897556836c1b3ca3267a52de3a3500234ea918b",
+     "bytes": 1895202,
+     "sha256": "15c20b5d776e146453cc511cf906fa7be727e6b292bb379218f62d00918ea45d",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-zh-Hant-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/03-noether-zh-Hant-base-sources.zip",
-     "bytes": 1148573,
-     "sha256": "c80206d14194bfa0604859146c0cf60208b221924c522ecc4cf45d2352f3869f",
+     "bytes": 1148506,
+     "sha256": "e5b3e8689746665f7f5dd991d38fa7b0fe01a071851b2c8281b0b9ceea1058f6",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-zh-Hant-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/06-noether-zh-Hant-emendations-sources.zip",
-     "bytes": 1156732,
-     "sha256": "773d72891314bb18c66db12bc6bbab73e8211f0569474a57218e7c37cc555e08",
+     "bytes": 1156664,
+     "sha256": "faaaf2c38988cd35e1801be0efb1b2b06cd45d07b29c783380985427bb6c2c78",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -648,7 +648,7 @@
     "name": "07-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/07-SHA256SUMS.txt",
     "bytes": 723,
-    "sha256": "2ddade2494b8285117435181ff72809d1c6dbe18cf312cd9da3dbd1366c228ec"
+    "sha256": "abb89e08872c21efbbb0778be51c90fc273a7c0c7e9acdeb094275e7ceaf2b36"
    },
    "translation_basis": "Generated from the Simplified Chinese text by the script-conversion program (opencc-python-reimplemented 0.1.7, s2t); vocabulary kept, no regional localization.",
    "authorship": "Program-generated Traditional-character form of the AI-translated Simplified Chinese text. Corrections and typesetting as for the Simplified Chinese edition; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -699,8 +699,8 @@
     {
      "name": "01-noether-es-base.pdf",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-es-2026-11-15-r2/01-noether-es-base.pdf",
-     "bytes": 2565161,
-     "sha256": "f02167935a375a7e7972007095c3d25f0b490fe1f866fb78ceaa5551cb745cd4",
+     "bytes": 2565148,
+     "sha256": "d04b760fd11155dbed3334a835b174c0c531a856cee23c68f23246d919c127ba",
      "layer": "base text",
      "format": "PDF",
      "pages": 478
@@ -708,8 +708,8 @@
     {
      "name": "04-noether-es-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-es-2026-11-15-r2/04-noether-es-emendations.pdf",
-     "bytes": 2576602,
-     "sha256": "8c9ecf5132ba42e23becd20e1ae24e4565458a0b6a940cdb6fa98083e33e916e",
+     "bytes": 2576588,
+     "sha256": "4ea54e59b7f6d70e92ef7ec5d9cd5753e570ae393085e238f96dd5648bc689a0",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 483
@@ -719,32 +719,32 @@
     {
      "name": "02-noether-es-base.tex",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-es-2026-11-15-r2/02-noether-es-base.tex",
-     "bytes": 2156693,
-     "sha256": "81691b275f02d44c8d812fe99a97bcd1f0b9929737567b28cb72a0d8c3a7ce09",
+     "bytes": 2156688,
+     "sha256": "16d064ba0df9a154988548048ddc12257652d1010509352ed66bcf3983627c01",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-es-emendations.tex",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-es-2026-11-15-r2/05-noether-es-emendations.tex",
-     "bytes": 2163111,
-     "sha256": "bcb729fe67b47ddd9d3fb94bc951cb5c670d167c453e0d703d9f0b6636ac4a05",
+     "bytes": 2163106,
+     "sha256": "4fe4af5d7417af753a37fc495981a1c663ab6bb5374061df18ebe8d145cd42a4",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-es-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-es-2026-11-15-r2/03-noether-es-base-sources.zip",
-     "bytes": 1093702,
-     "sha256": "d910f16bc5f26e578e4e67d52c7296e7c99909990aca399e80e2fc6cfe162c56",
+     "bytes": 1093680,
+     "sha256": "4d2f4e3a367f406620b463a60ea3d7278f0577cdcdf384222bb4f51db336cb88",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-es-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-es-2026-11-15-r2/06-noether-es-emendations-sources.zip",
-     "bytes": 1097198,
-     "sha256": "6b7f6ed6e97e7f76f6a838b403bcc58d5fd28cf21c9d8873ff8ac1fb654a8d7d",
+     "bytes": 1097169,
+     "sha256": "ba4279e4c3e50ea38eec6f42ef8ad598140a5fc2abe33cb3b83c428b5dc6503d",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -754,10 +754,10 @@
     "name": "07-noether-es-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-es-2026-11-15-r2/07-noether-es-SHA256SUMS.txt",
     "bytes": 577,
-    "sha256": "93baa385cb6a2ea5717a977147aa8fb3b7964199e006e8f805712bacb24ac42f"
+    "sha256": "084d43fecb255488d905c1be867a89d30d50b3d4f4c223e92a4a6229e73587ee"
    },
    "translation_basis": "Not named in the README.",
-   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/noether-es-2026-10-27-r3",
@@ -777,7 +777,7 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
@@ -809,8 +809,8 @@
     {
      "name": "01-noether-ru-base.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/01-noether-ru-base.pdf",
-     "bytes": 3434184,
-     "sha256": "575ab1487007652d3501ecbcfd0dff0095e4021496bc4899417b2b771d00fbe1",
+     "bytes": 3434173,
+     "sha256": "2a69ddce8c0702c7a75363fbc1c99e8e3e4ac06f6a7bb6705ded20736bdf8924",
      "layer": "base text",
      "format": "PDF",
      "pages": 523
@@ -818,8 +818,8 @@
     {
      "name": "04-noether-ru-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/04-noether-ru-emendations.pdf",
-     "bytes": 3455696,
-     "sha256": "0a73b65be432dd90af421c80a406c941b0069736f45f88a03edf5670dfca969c",
+     "bytes": 3455697,
+     "sha256": "cf88cdff78da6b268622406ca629fbc7efc0309ad45269b77a1de44ca16d92a4",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 528
@@ -829,32 +829,32 @@
     {
      "name": "02-noether-ru-base.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/02-noether-ru-base.tex",
-     "bytes": 3123354,
-     "sha256": "b56fee5ef48c9b7b25f2604dd3e12ca6797878c02003c950a7c18db8d6237619",
+     "bytes": 3123368,
+     "sha256": "7b339104a19dff29ae7d4216f8389287b1c0c93974c6028543614bcf3e20acd1",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-ru-emendations.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/05-noether-ru-emendations.tex",
-     "bytes": 3132613,
-     "sha256": "949683a3729c9e39a091129dc4a3e35b43856bcf115e79601d6dba1be42d02ec",
+     "bytes": 3132627,
+     "sha256": "a85c9e63f3ff8af7f6631717a26a0d4a9e11a46db9eb9dffafa554eee930edc8",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-ru-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/03-noether-ru-base-sources.zip",
-     "bytes": 1317616,
-     "sha256": "5d63dfc64a3203640af02a81066e92079d650205cc984e0e88787ed03f2739f9",
+     "bytes": 1317582,
+     "sha256": "4b8b133bda6a88742e0e4dda388cc84cc65890f1aa930ffde07cc39fa382253e",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-ru-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/06-noether-ru-emendations-sources.zip",
-     "bytes": 1321897,
-     "sha256": "d6a532b694b84e2c67d7bb25a9161a810d3dbf3f773e8d2814ec728d20d4e4c4",
+     "bytes": 1321862,
+     "sha256": "46f27a3823f12ae4308e7432829b49988244426845e2d69c8e33863587ca1ed1",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -864,10 +864,10 @@
     "name": "07-noether-ru-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/07-noether-ru-SHA256SUMS.txt",
     "bytes": 577,
-    "sha256": "e830d31460f86c000c2489f16f6ac327e083f952523cc98188d4cf41ebe3feca"
+    "sha256": "fbfd78053663d6a74e59899c7d3bbd06f95cd6a85ff0df02a6c3c40a1ec44698"
    },
    "translation_basis": "Not named in the README.",
-   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-ru/releases/tag/noether-ru-2026-10-27-r3",
@@ -887,7 +887,7 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
@@ -919,8 +919,8 @@
     {
      "name": "01-noether-uk-base.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-uk/releases/download/noether-uk-2026-11-15-r2/01-noether-uk-base.pdf",
-     "bytes": 3314244,
-     "sha256": "7d402f760a02e5abac05f9e35efba36e8073887f461e6749d956e77a79ff91a8",
+     "bytes": 3314270,
+     "sha256": "29f42779ab77a072aa69cf4f1f0482e0611a0e63e749bfe8147f72f233a7a708",
      "layer": "base text",
      "format": "PDF",
      "pages": 502
@@ -928,8 +928,8 @@
     {
      "name": "04-noether-uk-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-uk/releases/download/noether-uk-2026-11-15-r2/04-noether-uk-emendations.pdf",
-     "bytes": 3336688,
-     "sha256": "739b8b2f2c38ddc8003cfb5649d3e9f3fe79ce6461666e7cbf7c569804f6c29d",
+     "bytes": 3336714,
+     "sha256": "a42bb062e35db50ae1ada0b6d6fb547363ff5c2c2bea3bc4d01246936f072cb6",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 508
@@ -939,32 +939,32 @@
     {
      "name": "02-noether-uk-base.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-uk/releases/download/noether-uk-2026-11-15-r2/02-noether-uk-base.tex",
-     "bytes": 2947787,
-     "sha256": "069e2a3c9b863a9d60bd3ebdfef923bbdf06f18f1bb68407e1eabfa945e7c011",
+     "bytes": 2947798,
+     "sha256": "150184ec0bda223c38ebfbe790c06b8d95ef92866670f429d4ac7fb08a104539",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-uk-emendations.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-uk/releases/download/noether-uk-2026-11-15-r2/05-noether-uk-emendations.tex",
-     "bytes": 2956859,
-     "sha256": "70839ead9f6e2ea9ae45922ff06b05d305140e760e73c7392b3c25c3280b65d8",
+     "bytes": 2956870,
+     "sha256": "27dc8be1a78ab3318aa76012b8a6d8488bb6e63bed0d7366d527fb8ef734cbd1",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-uk-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-uk/releases/download/noether-uk-2026-11-15-r2/03-noether-uk-base-sources.zip",
-     "bytes": 1287883,
-     "sha256": "413aa540f093936ae497476e62e6b9bb143aaa1acbfff552c3a4ebb10f6a7743",
+     "bytes": 1287864,
+     "sha256": "55f9c1211112ad1b8e402bfc19892b31f728b7c91d6f732856157629bfc7e4c7",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-uk-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-uk/releases/download/noether-uk-2026-11-15-r2/06-noether-uk-emendations-sources.zip",
-     "bytes": 1292100,
-     "sha256": "ce5ac1d0b37772cd487ccd86d903fc1ac606c65dedaee2c7e9827db879c514eb",
+     "bytes": 1292082,
+     "sha256": "dbd90d4baa327d8b068a06ee87890fc0b5aa5141056169ff80c69f81fb59ff8c",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -974,10 +974,10 @@
     "name": "07-noether-uk-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-uk/releases/download/noether-uk-2026-11-15-r2/07-noether-uk-SHA256SUMS.txt",
     "bytes": 577,
-    "sha256": "132c6695803529ba400242c11870574092fdcc25a2eaa80f763e0bfcef1cfa65"
+    "sha256": "2bbfed122a51d2e9465a07971f54662fed712a6010f268fedafe49f7c68f9436"
    },
    "translation_basis": "Not named in the README.",
-   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-uk/releases/tag/noether-uk-2026-10-27-r3",
@@ -997,7 +997,7 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
@@ -1029,8 +1029,8 @@
     {
      "name": "01-noether-isv-Latn-base.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/01-noether-isv-Latn-base.pdf",
-     "bytes": 3015751,
-     "sha256": "6f3e7ee166467dde9e9189a479c790b40eeb18cfa3bff0a438f7e8f29f98ab6c",
+     "bytes": 3015766,
+     "sha256": "7399782801e3139bfd3365d1cbe18e7cd11f73b4ad53afe43185c030eee90a77",
      "layer": "base text",
      "format": "PDF",
      "pages": 483
@@ -1038,8 +1038,8 @@
     {
      "name": "04-noether-isv-Latn-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/04-noether-isv-Latn-emendations.pdf",
-     "bytes": 3036919,
-     "sha256": "471037e7ab78d949d60f494dcf1da4197f8607ca8de98895b7ef5ddd5c1a9153",
+     "bytes": 3036935,
+     "sha256": "0ddd5f2c3823a37ac830fd5fa791d68ffd19420f626a7496ddcca512af8119ad",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 488
@@ -1049,32 +1049,32 @@
     {
      "name": "02-noether-isv-Latn-base.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/02-noether-isv-Latn-base.tex",
-     "bytes": 2072013,
-     "sha256": "8fbc94240b78cad3166fe239919c0868da257a911e12b7b1b0c8d4058e497df5",
+     "bytes": 2072044,
+     "sha256": "ba1b9345dfd14f14114a0411eb52b8d9ce548650933bf1b4df28d0125e5144d4",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-isv-Latn-emendations.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/05-noether-isv-Latn-emendations.tex",
-     "bytes": 2078289,
-     "sha256": "8880b9d9a17c395292e6b1e11453ba85249eb5a214b29d01cfe57352a892958b",
+     "bytes": 2078320,
+     "sha256": "d786ee5c95bc0404eaef16389044a93d76572ea7c26d43ec9cc78908759fc050",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-isv-Latn-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/03-noether-isv-Latn-base-sources.zip",
-     "bytes": 1117681,
-     "sha256": "516417e79c3bd9ba6ccef86f0f76c674a1ea028032d14a980dcba88d1b4e107b",
+     "bytes": 1117709,
+     "sha256": "9c310b49e6af08b2128788e2f5056a87bed4d388b90cd3597156e27c60126c06",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-isv-Latn-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/06-noether-isv-Latn-emendations-sources.zip",
-     "bytes": 1121498,
-     "sha256": "d32e155b2c60aeb04917d030e5d745e664c9265c7213f138294384eecdebf78d",
+     "bytes": 1121522,
+     "sha256": "0d4344992e473f2f71a290b29b6ba208b40575a135079cba0efd8d0ce4f97ce4",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -1084,10 +1084,10 @@
     "name": "07-noether-isv-Latn-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/07-noether-isv-Latn-SHA256SUMS.txt",
     "bytes": 613,
-    "sha256": "213399e504d71b0f689350d77ff59131e0f3a42c5a2f79cc059475d438d3b062"
+    "sha256": "404c2b730bd6f7a958329955ecbd007c9186460f766e1de384cb74fa37faa48e"
    },
    "translation_basis": "Not named in the README.",
-   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-isv/releases/tag/noether-isv-2026-10-27-r3",
@@ -1107,7 +1107,7 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
@@ -1139,8 +1139,8 @@
     {
      "name": "01-noether-isv-Cyrl-base.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/01-noether-isv-Cyrl-base.pdf",
-     "bytes": 3316113,
-     "sha256": "63a1ffc38e5cf9af3f2761949a97ac93f212e4a24c50b2cd7433a3ee4ee452e6",
+     "bytes": 3316147,
+     "sha256": "7d22d47977b3790f7855d172213d3d54d5b9ddee4b945a4722b3b1041edd0c6a",
      "layer": "base text",
      "format": "PDF",
      "pages": 502
@@ -1148,8 +1148,8 @@
     {
      "name": "04-noether-isv-Cyrl-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/04-noether-isv-Cyrl-emendations.pdf",
-     "bytes": 3338210,
-     "sha256": "f2730eb09f7dc5d20b28542922fa2a6cd5c00af224ddde42b5a0438d50c17658",
+     "bytes": 3338250,
+     "sha256": "9bcebe56c318625c819e706f66aadce450f6c928f39006be42300a8185edbd14",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 507
@@ -1159,32 +1159,32 @@
     {
      "name": "02-noether-isv-Cyrl-base.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/02-noether-isv-Cyrl-base.tex",
-     "bytes": 2960916,
-     "sha256": "d36b441d09679e1639f3ea370a24a8f9a9b825eb73ccc8a92f45e1371e43fe3f",
+     "bytes": 2960943,
+     "sha256": "0ad4f274ccbbd2abcb44bcbee484e0c883c6671d06d2405fb08412ee15b41162",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-isv-Cyrl-emendations.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/05-noether-isv-Cyrl-emendations.tex",
-     "bytes": 2970040,
-     "sha256": "d8aee78bfc0e83e3294b9ee3fdc99ba30032c6bdd4a7a9be1abe7eb066ec50af",
+     "bytes": 2970067,
+     "sha256": "5ae97e80d25186b3bf24bf852cf47cc592c83a7f8722f187c9379267bad1fb78",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-isv-Cyrl-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/03-noether-isv-Cyrl-base-sources.zip",
-     "bytes": 1279626,
-     "sha256": "ff7eb7683afa4c4352452cbc9279813080aa9c3c735a2e6f1d9e1ef49c233670",
+     "bytes": 1279639,
+     "sha256": "dfe84265671de7f6b5ed9b7d19a994c1d5bdee346a763d8fc5e60a621835f8ff",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-isv-Cyrl-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/06-noether-isv-Cyrl-emendations-sources.zip",
-     "bytes": 1283910,
-     "sha256": "8cd80ca8badd7963193480f227fdbf2cb71e60e860702f5acea246a5167632cf",
+     "bytes": 1283922,
+     "sha256": "4cc957ccca3ee6c99b4bc78453cfc09f0977ab42789c237ff65db6a508be051d",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -1194,10 +1194,10 @@
     "name": "07-noether-isv-Cyrl-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/07-noether-isv-Cyrl-SHA256SUMS.txt",
     "bytes": 613,
-    "sha256": "faf58a45a6b49b7af906757132a356f0ffcf9e866ffd5d40eedaee4383993399"
+    "sha256": "64c90a2000969df75f4c9da9c413cb7d2dfb462901aabad9405e0dfb1b06af76"
    },
    "translation_basis": "Cyrillic-script form of the Interslavic text.",
-   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Cyrillic-script form of the Interslavic text. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Cyrillic-script form of the Interslavic text. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-isv/releases/tag/noether-isv-2026-10-27-r3",
@@ -1214,7 +1214,7 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026",
     "other": "Cyrillic-script form of the Interslavic text"
    },
@@ -1247,8 +1247,8 @@
     {
      "name": "01-noether-ja-base.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/01-noether-ja-base.pdf",
-     "bytes": 2969841,
-     "sha256": "a5c6f70b915c42664377de0c8877a5b55431ace3f53668753f40f297a6601fef",
+     "bytes": 2969867,
+     "sha256": "fcd73747e8bdfa2bb63cccc7e371a268ce91b1ea28596fb334e599346c57e403",
      "layer": "base text",
      "format": "PDF",
      "pages": 422
@@ -1256,8 +1256,8 @@
     {
      "name": "04-noether-ja-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/04-noether-ja-emendations.pdf",
-     "bytes": 2980885,
-     "sha256": "1acf981813901bf18415a97647d844c225c15d8c7af02212b63ef388061f6798",
+     "bytes": 2980921,
+     "sha256": "4e821f1d2505e0a2689b49085335730b0faeb2d1fa7afe01329ab1ad8589b3f8",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 427
@@ -1267,32 +1267,32 @@
     {
      "name": "02-noether-ja-base.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/02-noether-ja-base.tex",
-     "bytes": 2162642,
-     "sha256": "40111546f593eda750e072341ac4fc96f0b344ee5c375cd1429afb9139f31d94",
+     "bytes": 2162647,
+     "sha256": "e996e878ff0873f0f07cdfc41720286d8e1e700cb477022f77fbcb426b5295ee",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-ja-emendations.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/05-noether-ja-emendations.tex",
-     "bytes": 2169305,
-     "sha256": "cc908abeef25df9e6e5367da2d48abc63ac14a8545803723d3cae7cc2025a544",
+     "bytes": 2169310,
+     "sha256": "9f83c640794aaaf5b7d95719c258df702a5df7c4fd2075886b1158825447d0a7",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-ja-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/03-noether-ja-base-sources.zip",
-     "bytes": 1094867,
-     "sha256": "12dbc951d5c04e2ba30bf31b94ef1eb82277877d705aed274f1d60f7746259e8",
+     "bytes": 1094814,
+     "sha256": "b8d288dcbf5c307d24e4c94bda4cf404eee1ae84a62905dc60363a9144cea736",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-ja-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/06-noether-ja-emendations-sources.zip",
-     "bytes": 1098721,
-     "sha256": "6e6443664fd213ee3828ae66d6332cace5109d86a79cad9608812938933115b2",
+     "bytes": 1098663,
+     "sha256": "9031e48d2e9947c99715ea377db3ac860e943262ef1cc2bdd402c3ba69c781d9",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -1302,10 +1302,10 @@
     "name": "07-noether-ja-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/07-noether-ja-SHA256SUMS.txt",
     "bytes": 577,
-    "sha256": "98cccdce3bacab64bae2bb9c6fa4be74b57953798566411e1750e218e432f668"
+    "sha256": "1a2e3a8d2afbea043fb7d4972c44fe5af1a7f04b1cd8813916b59f478e27a680"
    },
    "translation_basis": "The README names Japanese 2026-08-13 r10 (release ja-r10-20260813) and German ED0014/v051.",
-   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/emmy-noether-ja/releases/tag/noether-ja-2026-10-27-r3",
@@ -1325,7 +1325,7 @@
    ],
    "edition_date": "2026-11-15",
    "production": {
-    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
@@ -1383,13 +1383,13 @@
      "sha256": "08e811e764c6cdebc0d115bf9211c252f78a6139a494470796fc615f819f1bf7"
     }
    ],
-   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "limitations": [
     "No PDF is published for this partial translation."
    ],
    "production": {
-    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
@@ -1447,13 +1447,13 @@
      "sha256": "f2afc408bd8fe5c0281dfa308d360bc424f5eabb319757def95bbba7c4ee3e14"
     }
    ],
-   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "limitations": [
     "No PDF is published for this partial translation."
    ],
    "production": {
-    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
@@ -1504,13 +1504,13 @@
      "sha256": "4f7b663fe1646e8c7e18ffb9c3eec0dc5d0ad5fbb2b3a1f39ef915d19fc1baa5"
     }
    ],
-   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "limitations": [
     "No PDF is published for this partial translation."
    ],
    "production": {
-    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
@@ -1553,13 +1553,13 @@
      "sha256": "bef53fe40d9356e1260412050561e845dfbfe162240d3c897daced0aeb1e55b7"
     }
    ],
-   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Source preparation: OpenAI Codex GPT-6 Astra at reasoning effort ultra.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Source preparation: OpenAI Codex GPT-6 Astra at reasoning effort ultra.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "limitations": [
     "No PDF is published for this partial translation."
    ],
    "production": {
-    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "Source preparation: OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
@@ -1602,13 +1602,13 @@
      "sha256": "fac9ce97b79d0907e3950f4267bcb234d543943cc4bfc274eb18c57f62c2c963"
     }
    ],
-   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account. Source preparation: OpenAI Codex GPT-6 Astra at reasoning effort ultra.",
+   "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Source preparation: OpenAI Codex GPT-6 Astra at reasoning effort ultra.",
    "rights": "README and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.",
    "limitations": [
     "No PDF is published for this partial translation."
    ],
    "production": {
-    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra), by the user's account",
+    "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "Source preparation: OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
    "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
