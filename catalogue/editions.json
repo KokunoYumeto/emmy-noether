@@ -1,6 +1,6 @@
 {
  "schema": "noether-translations-catalogue/1.0.0",
- "generated_utc": "2026-11-15T17:03:37+00:00",
+ "generated_utc": "2026-12-10T22:43:15+00:00",
  "corpus": {
   "author": "Emmy Noether (1882-1935)",
   "contents": "Papers 1-43; the lectures \"Algebra der hyperkomplexen Größen\" (winter semester 1929/30) written up by M. Deuring; H. Kapferer's paper with its supplement written jointly with E. Noether; bibliography and the lists of short communications, book reviews and books produced with Emmy Noether's participation.",
@@ -145,8 +145,8 @@
     {
      "name": "01-noether-en-base.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/01-noether-en-base.pdf",
-     "bytes": 2654393,
-     "sha256": "2d639a6304d506674b6c9e22e94a940cd92a166130e41a82a35502ea49dbe23d",
+     "bytes": 2652995,
+     "sha256": "3a4a97ad46500bd273bae26a0da26ea97bcc8ee5ed3855db580fce1b663357ff",
      "layer": "base text",
      "format": "PDF",
      "pages": 463
@@ -154,8 +154,8 @@
     {
      "name": "04-noether-en-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/04-noether-en-emendations.pdf",
-     "bytes": 2664200,
-     "sha256": "92983fc7c57b0c3a25049e45832d354f8691e5f945b06d7fe9858bea1c4d7da9",
+     "bytes": 2663689,
+     "sha256": "70095d39c2a84150002271e3a9c34c87ff3ac998d33f3246baaf46daffdb4592",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 468
@@ -165,32 +165,32 @@
     {
      "name": "02-noether-en-base.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/02-noether-en-base.tex",
-     "bytes": 2888533,
-     "sha256": "96c9625560b7f8b5aab6b202fb1ef929bfa05670dd7f57d50aee19f0bd9e4bcc",
+     "bytes": 2888287,
+     "sha256": "01ac15a41db0d3f32530fc7595d4f4da86a177bafd86d8860078d15c24e48337",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-en-emendations.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/05-noether-en-emendations.tex",
-     "bytes": 2894507,
-     "sha256": "8452bdf6cfdd754aa556d0d832c8a6755b1571711fff4e642b8930e709d5b769",
+     "bytes": 2894261,
+     "sha256": "eeb2462907f9b1efda62e6976a30b52d4a8ff3969c1133afd3c00ef84aedd622",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-en-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/03-noether-en-base-sources.zip",
-     "bytes": 1447396,
-     "sha256": "80e120f0c263f200ace3dcaa6953d744e68d56fde8783aed28650682c62ff88b",
+     "bytes": 1447204,
+     "sha256": "ca50fbee8a7c1e896314d67a4d3a3e77577ca2b5d827391a1f82f37e2d03c3ad",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-en-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/06-noether-en-emendations-sources.zip",
-     "bytes": 1450637,
-     "sha256": "885fb46236d083fc889be9f0997e69fccb17916828b4e8d940cce8527180d523",
+     "bytes": 1450455,
+     "sha256": "bb5829b998f8ba155d3c846d1b88690698e34f60323f8ea8b947bb5b9420ef1d",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -200,7 +200,7 @@
     "name": "07-noether-en-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/07-noether-en-SHA256SUMS.txt",
     "bytes": 577,
-    "sha256": "67a4bac3627eda0bd0d95d640276118b43bc101ec5133288938a359f75a32a95"
+    "sha256": "c37da8ddc9f4d6e07f8ffff2055d07cef2053685c4cfe9bb6a96d55e08825793"
    },
    "translation_basis": "The README names German edition NOETH-DE-ED-0021 as the source of the inherited English text.",
    "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -251,8 +251,8 @@
     {
      "name": "01-noether-fr-texte-base.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/01-noether-fr-texte-base.pdf",
-     "bytes": 4371747,
-     "sha256": "1b1af38f6ab9d38f85895fe8e0ccff7d07e72ac5d72d0bf7aa00e80a2fcd3fa3",
+     "bytes": 4376144,
+     "sha256": "c64cf904802ac810fd7512d8e4a4e2109f24164a4f4731eb08fef438280bf51b",
      "layer": "base text",
      "format": "PDF",
      "pages": 496
@@ -260,8 +260,8 @@
     {
      "name": "04-noether-fr-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/04-noether-fr-emendations.pdf",
-     "bytes": 4392667,
-     "sha256": "0e513dafc54364b9d1619aafb494940cb138e79fe8fb8c5e61d61a47d06277a2",
+     "bytes": 4393484,
+     "sha256": "abd581b654cd4e81135a096e89c2d3c31b6a68f3a84004a7a745161fbc1e7dc4",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 501
@@ -271,32 +271,32 @@
     {
      "name": "02-noether-fr-texte-base.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/02-noether-fr-texte-base.tex",
-     "bytes": 2299855,
-     "sha256": "d49e5e7d2a6e7e41cfbff02109958d5bea1f43d634476e65de41e5a08f3c4ad9",
+     "bytes": 2299791,
+     "sha256": "c9c1385e053718d515cf98626af8c5eff302e3211be1e92fcf32539ec51ecc4e",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-fr-emendations.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/05-noether-fr-emendations.tex",
-     "bytes": 2306409,
-     "sha256": "b71b3a143b35a4bb83f055da959c853ed3a3d84734200187f617b5965b12c153",
+     "bytes": 2306345,
+     "sha256": "40c33413ecb0c6f2e2565bfb6160431b1f719b68fb933eae75ca497be87e6cac",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-fr-texte-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/03-noether-fr-texte-base-sources.zip",
-     "bytes": 1280257,
-     "sha256": "054be43409c586ba5d0d2d1577aa407a762f93e6e2e43b360fc6ec9d98623bb8",
+     "bytes": 1280224,
+     "sha256": "99c754b47146ba18a5e45b257d1046c07eba64dbdbef2a497ad3e5add4ecc048",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-fr-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/06-noether-fr-emendations-sources.zip",
-     "bytes": 1288071,
-     "sha256": "fc6d3942d71db2f04194cb142e3247a470eaace7dd35215280a6b7bb623b5a77",
+     "bytes": 1288037,
+     "sha256": "82c6bf35b54f3b3b5f5a76cbe4df01e442ed666cae8742b2a8bf8016b78a1422",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -306,7 +306,7 @@
     "name": "07-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/07-SHA256SUMS.txt",
     "bytes": 589,
-    "sha256": "7f084ec175381385b9970e2534f869753bcd8a0623eab88587ba330ea0d8b451"
+    "sha256": "ceefbff2de36324a8d2507ad5097698e5756c6bae84a37a8400faf5a3e4fba14"
    },
    "translation_basis": "Source editions named in the README: French ED0014/v051 (release ed0014-v051-r1) and German ED0014/v051.",
    "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -359,8 +359,8 @@
     {
      "name": "01-noether-ko-base.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/01-noether-ko-base.pdf",
-     "bytes": 2785936,
-     "sha256": "4c90f641bfdd13f587ed964015fc12ca695995bf86df19887c893e67d9abfce2",
+     "bytes": 2785322,
+     "sha256": "c9f8f6846703936d83ae5084843a88d7170266cecd7195210b1343aa34383066",
      "layer": "base text",
      "format": "PDF",
      "pages": 518
@@ -368,8 +368,8 @@
     {
      "name": "04-noether-ko-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/04-noether-ko-emendations.pdf",
-     "bytes": 2796345,
-     "sha256": "512bb8c348834a77dc8847bbaf2ab8375888664a7a9619b929cabdd84df0bb14",
+     "bytes": 2796364,
+     "sha256": "51dcfae0fb260d027377f40dd7e5b108b1947164e28dc6ed1a94be171ef2f430",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 524
@@ -379,32 +379,32 @@
     {
      "name": "02-noether-ko-base.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/02-noether-ko-base.tex",
-     "bytes": 2150970,
-     "sha256": "95a435011e82ef069f6952b5d168ccc77ef35f29a672527f61ca04ac258fe7ea",
+     "bytes": 2150910,
+     "sha256": "ef6960be0f55cd2a6cffa7ad9c6abe7a4cb75021b29afa36daff51c582baf8d0",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-ko-emendations.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/05-noether-ko-emendations.tex",
-     "bytes": 2157382,
-     "sha256": "2e5301c484a5322a3c43d461656b3d032d05770bceb599a2a1398957eb04dce7",
+     "bytes": 2157322,
+     "sha256": "466d7002404f9f6ca532876d089dd84a283f7cf6a46916ee9c27e757cc51c6bd",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-ko-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/03-noether-ko-base-sources.zip",
-     "bytes": 1147788,
-     "sha256": "789eca1ec79df657d8a5d0e75c6bf5a8c9b20c816d80a79f28f0e781c384ab8d",
+     "bytes": 1147681,
+     "sha256": "04f8b2a4fa8242fb2cd0bb91b1bca50a66116c29d818a4c12c5052a2014cface",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-ko-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/06-noether-ko-emendations-sources.zip",
-     "bytes": 1156767,
-     "sha256": "e32a5804ef43c645ac16d2fee10c59b9024e71f5528a367649b8744c9fb19562",
+     "bytes": 1156660,
+     "sha256": "2400a0552081333ce31a0def0e015d72a05e87031889414443b61525c55cbb12",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -414,7 +414,7 @@
     "name": "07-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/07-SHA256SUMS.txt",
     "bytes": 571,
-    "sha256": "f0b39b00cb2484d19ea2140fcb3a6747e3c67f10c85e5e4e6ab34ff99651aad9"
+    "sha256": "325802fb368c1be80fec79e96f13a3347cc6de7f629002e236e1439e4474bf27"
    },
    "translation_basis": "The README names Korean v1.0.0 (2026-08-13, release v1.0.0) as the base; its German base was ED0011/v047.",
    "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -466,8 +466,8 @@
     {
      "name": "01-noether-zh-Hans-base.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/01-noether-zh-Hans-base.pdf",
-     "bytes": 2595616,
-     "sha256": "6ef7c1634128d3a77cb0b0a1def95b5f83ef62d6534f7272a5914961bd4b9ede",
+     "bytes": 2594822,
+     "sha256": "f0713cd4314fe1130ec993fd1a11344b1b168ff075883f02d08d1450653fe5e6",
      "layer": "base text",
      "format": "PDF",
      "pages": 426
@@ -475,8 +475,8 @@
     {
      "name": "04-noether-zh-Hans-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/04-noether-zh-Hans-emendations.pdf",
-     "bytes": 2606496,
-     "sha256": "12f6b7f0ae6cc3df7c0fa92c843d58de6d5eac3bf40e20fd43e70831026aa491",
+     "bytes": 2606305,
+     "sha256": "7258e3b3c409719dfcb0ec5fd39f50d02b39c435e2362f7e330360e6b1bd4d36",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 431
@@ -486,32 +486,32 @@
     {
      "name": "02-noether-zh-Hans-base.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/02-noether-zh-Hans-base.tex",
-     "bytes": 1889576,
-     "sha256": "9e2547c1aaf215e13a5e2173346d1919706fc1994c76934f290331562dfd7047",
+     "bytes": 1889556,
+     "sha256": "df91270c3b5e8c7618a932d65b6a5c507ce81ca1ef8da88a1d13f79d676a1361",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-zh-Hans-emendations.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/05-noether-zh-Hans-emendations.tex",
-     "bytes": 1895101,
-     "sha256": "82d6a9076ceb52906046f9c5495ef9437f3c08bffa142c880e45057bd03a60b2",
+     "bytes": 1895081,
+     "sha256": "27d1e79bbb8309e2f9a7f9d2445591733310567adc91572df9bea4276d37da46",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-zh-Hans-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/03-noether-zh-Hans-base-sources.zip",
-     "bytes": 70583984,
-     "sha256": "667fe1188ed9510873fb57daade30cbf20be90494a7869738c35f72a6ea525e3",
+     "bytes": 70583593,
+     "sha256": "3c62735d56cb96a8ccdd7341986a850dd9f1add5b3194a728bf0491a343c6d7d",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-zh-Hans-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/06-noether-zh-Hans-emendations-sources.zip",
-     "bytes": 70592075,
-     "sha256": "49a4efad594373c2af4bd53574449423a011c224be1920db009e1ac955f07f32",
+     "bytes": 70591686,
+     "sha256": "97048e6e12599985e502bc91815edcf8229f051afb9ed9b391eb93e4ab6e669a",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -530,7 +530,7 @@
     "name": "07-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/07-SHA256SUMS.txt",
     "bytes": 723,
-    "sha256": "18878219a09667a9271c4a25e0f551476adb256bbb3c08232791d3f48c76dcfe"
+    "sha256": "af5c53fda9baced4cc274ee36dd563497b781e9af2488a097410bf3482ba5d13"
    },
    "translation_basis": "The README names Simplified Chinese v1.0.0 (2026-08-14, release v1.0.0) as the base; its German base was ED0011/v047.",
    "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Compilation and script-conversion program: OpenAI Codex GPT-5.6 Sol at reasoning effort ultra, 12 August 2026. Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -584,8 +584,8 @@
     {
      "name": "01-noether-zh-Hant-base.pdf",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/01-noether-zh-Hant-base.pdf",
-     "bytes": 3206043,
-     "sha256": "b3fbdb16e3c8ea495d349bf63bf0e7f152c301b3c575f63774e526fb40014d4d",
+     "bytes": 3204421,
+     "sha256": "cdafdd0f0b34ba6b9edc7001209fc3fc94a88c4618070fe74a43fdb0f3142e21",
      "layer": "base text",
      "format": "PDF",
      "pages": 426
@@ -593,8 +593,8 @@
     {
      "name": "04-noether-zh-Hant-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/04-noether-zh-Hant-emendations.pdf",
-     "bytes": 3217515,
-     "sha256": "3afd12ff1d9c656c1421bbb23ae312ace2eadb6fe42275902f73cb57d3e47218",
+     "bytes": 3216708,
+     "sha256": "779896684b171b8072a6d756f38b5e8e36dc28b80defa3380bf96326f2a70937",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 431
@@ -604,32 +604,32 @@
     {
      "name": "02-noether-zh-Hant-base.tex",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/02-noether-zh-Hant-base.tex",
-     "bytes": 1889674,
-     "sha256": "992be6a7511360634128f9cf7d6a0d7d9cce9f732d6cb1c4c3f04e12d9b73485",
+     "bytes": 1889511,
+     "sha256": "8fb0c723b1c72d71fc1e9c3359ac05091e48b7a04141f27c558bd00fa474d9f2",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-zh-Hant-emendations.tex",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/05-noether-zh-Hant-emendations.tex",
-     "bytes": 1895202,
-     "sha256": "15c20b5d776e146453cc511cf906fa7be727e6b292bb379218f62d00918ea45d",
+     "bytes": 1895039,
+     "sha256": "5fb5442fd441258f2ee1c3b03b11da6636cd6092737b2612bf10542bf5f0d853",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-zh-Hant-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/03-noether-zh-Hant-base-sources.zip",
-     "bytes": 1148506,
-     "sha256": "e5b3e8689746665f7f5dd991d38fa7b0fe01a071851b2c8281b0b9ceea1058f6",
+     "bytes": 1148040,
+     "sha256": "1ee46baa7b19813c90d6a6d04d98ebe39c909367b4872e41b24e686a51601e37",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-zh-Hant-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/06-noether-zh-Hant-emendations-sources.zip",
-     "bytes": 1156664,
-     "sha256": "faaaf2c38988cd35e1801be0efb1b2b06cd45d07b29c783380985427bb6c2c78",
+     "bytes": 1156196,
+     "sha256": "27d998dd6cbf31e86993381ea706ab4c1bc9edbcbfe976a828e8ed1d19eed0b7",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -648,7 +648,7 @@
     "name": "07-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/07-SHA256SUMS.txt",
     "bytes": 723,
-    "sha256": "abb89e08872c21efbbb0778be51c90fc273a7c0c7e9acdeb094275e7ceaf2b36"
+    "sha256": "24bfba86dd1fb1ee8cde946ef4c6106059eddc63cffb6f28791e94d9bb70f2c0"
    },
    "translation_basis": "Generated from the Simplified Chinese text by the script-conversion program (opencc-python-reimplemented 0.1.7, s2t); vocabulary kept, no regional localization.",
    "authorship": "Program-generated Traditional-character form of the AI-translated Simplified Chinese text. Corrections and typesetting as for the Simplified Chinese edition; layout pass (displays more than 2pt too wide set one size smaller): Claude Opus 5.5 at effort high, 15 November 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
@@ -1247,8 +1247,8 @@
     {
      "name": "01-noether-ja-base.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/01-noether-ja-base.pdf",
-     "bytes": 2969867,
-     "sha256": "fcd73747e8bdfa2bb63cccc7e371a268ce91b1ea28596fb334e599346c57e403",
+     "bytes": 2974146,
+     "sha256": "02ba0fa8b167a56eedbe53c4358e4df3e3a4f413c4ee41dab0d78209e0cbf296",
      "layer": "base text",
      "format": "PDF",
      "pages": 422
@@ -1256,8 +1256,8 @@
     {
      "name": "04-noether-ja-emendations.pdf",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/04-noether-ja-emendations.pdf",
-     "bytes": 2980921,
-     "sha256": "4e821f1d2505e0a2689b49085335730b0faeb2d1fa7afe01329ab1ad8589b3f8",
+     "bytes": 2985617,
+     "sha256": "292a97a546dc40ccb675ed10f3c301a6bb95b29635fe108224f3d38d1e1858b2",
      "layer": "text with emendations",
      "format": "PDF",
      "pages": 427
@@ -1267,32 +1267,32 @@
     {
      "name": "02-noether-ja-base.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/02-noether-ja-base.tex",
-     "bytes": 2162647,
-     "sha256": "e996e878ff0873f0f07cdfc41720286d8e1e700cb477022f77fbcb426b5295ee",
+     "bytes": 2162652,
+     "sha256": "8d1d8975e0634b4d637aa6e01622dcd8441781b4b4bf208c454db047836072a5",
      "layer": "base text",
      "format": "TEX"
     },
     {
      "name": "05-noether-ja-emendations.tex",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/05-noether-ja-emendations.tex",
-     "bytes": 2169310,
-     "sha256": "9f83c640794aaaf5b7d95719c258df702a5df7c4fd2075886b1158825447d0a7",
+     "bytes": 2169315,
+     "sha256": "cbb75a61cb43d327ddb96c14ef887489cb59bb1ef296a6992a0a94d556372b3e",
      "layer": "text with emendations",
      "format": "TEX"
     },
     {
      "name": "03-noether-ja-base-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/03-noether-ja-base-sources.zip",
-     "bytes": 1094814,
-     "sha256": "b8d288dcbf5c307d24e4c94bda4cf404eee1ae84a62905dc60363a9144cea736",
+     "bytes": 1094803,
+     "sha256": "4b389b2b8cb6efd6a12b2a36e8286fdaf0f6ad95f496275c5833cb9a4830d7eb",
      "layer": "base text",
      "format": "ZIP"
     },
     {
      "name": "06-noether-ja-emendations-sources.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/06-noether-ja-emendations-sources.zip",
-     "bytes": 1098663,
-     "sha256": "9031e48d2e9947c99715ea377db3ac860e943262ef1cc2bdd402c3ba69c781d9",
+     "bytes": 1098653,
+     "sha256": "06cd5d5122a99206a96ad011fe8878feb59da44a60e9491c63e00a6e435263ff",
      "layer": "text with emendations",
      "format": "ZIP"
     }
@@ -1302,7 +1302,7 @@
     "name": "07-noether-ja-SHA256SUMS.txt",
     "url": "https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/07-noether-ja-SHA256SUMS.txt",
     "bytes": 577,
-    "sha256": "1a2e3a8d2afbea043fb7d4972c44fe5af1a7f04b1cd8813916b59f478e27a680"
+    "sha256": "331f92e3ca12f1c4c0c737a7bef1af6ca77dc5eccf0561d0e94f97f41c5f072e"
    },
    "translation_basis": "The README names Japanese 2026-08-13 r10 (release ja-r10-20260813) and German ED0014/v051.",
    "authorship": "AI-translated. Translation: mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra). Corrections and typesetting: OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026; corrections from the German, passages translated anew by Claude Opus 5.5 at effort max and applied by Claude Opus 5.5 at effort high, 15 November 2026.",
