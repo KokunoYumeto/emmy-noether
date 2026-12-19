@@ -1,6 +1,6 @@
 {
  "schema": "noether-translations-catalogue/1.0.0",
- "generated_utc": "2026-12-17T20:34:59+00:00",
+ "generated_utc": "2026-12-19T17:27:57+00:00",
  "corpus": {
   "author": "Emmy Noether (1882-1935)",
   "contents": "Papers 1-43; the lectures \"Algebra der hyperkomplexen Größen\" (winter semester 1929/30) written up by M. Deuring; H. Kapferer's paper with its supplement written jointly with E. Noether; bibliography and the lists of short communications, book reviews and books produced with Emmy Noether's participation.",
@@ -520,8 +520,8 @@
     {
      "name": "08-noether-chinese-script-code-2026-10-24-r2.zip",
      "url": "https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/08-noether-chinese-script-code-2026-10-24-r2.zip",
-     "bytes": 32553,
-     "sha256": "2b3744f87305c5d6ef04f069e19d8825fbc3997d1a918f086187f89008f8bfce",
+     "bytes": 32574,
+     "sha256": "7726e9a5a72eaf625dc29dc3878a28b069f91e484ecbacf422ff30ad0f4c6161",
      "layer": "program",
      "format": "ZIP"
     }
@@ -638,8 +638,8 @@
     {
      "name": "08-noether-chinese-script-code-2026-10-24-r2.zip",
      "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/08-noether-chinese-script-code-2026-10-24-r2.zip",
-     "bytes": 32553,
-     "sha256": "2b3744f87305c5d6ef04f069e19d8825fbc3997d1a918f086187f89008f8bfce",
+     "bytes": 32574,
+     "sha256": "7726e9a5a72eaf625dc29dc3878a28b069f91e484ecbacf422ff30ad0f4c6161",
      "layer": "program",
      "format": "ZIP"
     }
