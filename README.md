@@ -7,7 +7,7 @@ Every collection is published as two text layers, each as a PDF, a single editab
 - **Base text** keeps the readings of the original printings; editorial notes discuss the readings in question.
 - **Text with emendations** applies the editorial corrections; each correction is explained in an editorial note.
 
-[Visual edition chooser](index.html) · [Machine-readable catalogue](catalogue/editions.json)
+[Read the editions online](https://kokunoyumeto.github.io/emmy-noether/) · [Visual edition chooser](index.html) · [Drafts and excerpts](#working-texts-by-language) · [Machine-readable catalogue](catalogue/editions.json)
 
 ## How this was made: AI's failure modes, and what we do about them
 
@@ -100,6 +100,29 @@ The German text of the works, compared page by page with the printed originals (
 | Bahasa Indonesia (Indonesian) | Paper 36 and the opening of Paper 6; editable LaTeX sources, no PDF. | [02-01-Noether_Paper36_Indonesian_SourceReconciled_v001.tex](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/main/editions/noether/2026-10-24/id/current/02-01-Noether_Paper36_Indonesian_SourceReconciled_v001.tex) · [02-02-p06_id_t01.tex](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/main/editions/noether/2026-10-24/id/current/02-02-p06_id_t01.tex) · [03-noether-id-sources.zip](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/main/editions/noether/2026-10-24/id/current/03-noether-id-sources.zip) |
 | Türkçe (Turkish) | Paper 36; editable LaTeX source, no PDF. | [02-noether-tr.tex](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/main/editions/noether/2026-10-24/tr/current/02-noether-tr.tex) · [03-noether-tr-sources.zip](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/main/editions/noether/2026-10-24/tr/current/03-noether-tr-sources.zip) |
 
+## Working texts by language
+
+The [source archive](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether) contains separate AI-translated drafts and excerpts. Each link below downloads editable LaTeX with a guide to the text. The nine alternative readings of the emended edition still need comparison with the German. The reader PDFs above retain their own source files.
+
+The Indonesian and Turkish selections below supplement the independent texts of Paper 36. For Arabic and Persian, the text of Paper 9 is in the [partial translations](#partial-translations).
+
+| Language | What the archive contains and where to compare |
+|---|---|
+| [English](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-en.zip) | Notes in Papers 2, 4, 5, 13 and 40. Compare the placement of notes and the numbering at the start of each paper. |
+| [Spanish](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-es.zip) | Paper 31, §§4–6. The second text also has readings in Papers 2 and 30 and elsewhere. Check those passages and the note sequence against the German. |
+| [French](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-fr.zip) | Formulae and notes in Papers 24, 30 and 31. The texts differ in the mathematical displays as well as in note placement. |
+| [Russian](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-ru.zip) | Papers 41–43 in full-length draft form. The other text has separate formula and note readings. Compare both for Papers 2, 4–6, 9, 13, 30 and 31. |
+| [Ukrainian](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-uk.zip) | Full-length drafts of Papers 41–43. Notes and formulae elsewhere, particularly in Papers 2, 4–6, 9, 13, 30 and 31, still need comparison. |
+| [Japanese](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-ja.zip) | Papers 40 and 41 and passages in Papers 13, 30, 32, 35 and 42. Check the end of each paper and the correspondence of its notes. |
+| [Chinese, Simplified](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-zh-Hans.zip) | Paper 31, §§4–6, and readings in Papers 4, 13, 24, 31, 35 and 40. Compare formulae in both texts. |
+| [Chinese, Traditional characters](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-zh-Hant.zip) | Paper 31, §§4–6, and readings in Papers 4, 13, 24, 31, 35 and 40. The Chinese translation underlies both scripts. |
+| [Interslavic, Cyrillic script](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-isv-Cyrl.zip) | An alternative Cyrillic text with different mathematical notation. The Latin-script reader remains a separate witness. Check the formulas and the extent of Papers 41–43. |
+| [Arabic](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-ar.zip) | Papers 1–8 in two layers. Separate excerpts from Papers 19, 30 and 40 and the bibliography. The public partial text also has 50 of the 197 segments of Paper 9. |
+| [Persian](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-fa.zip) | Papers 1–8 in two layers. Separate excerpts from Papers 19, 21, 30 and 40. The public partial text also has 50 of the 197 segments of Paper 9. |
+| [Indonesian](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-id.zip) | 106 units. Papers 1–18 and parts 1–7 of 15 in Paper 19. The first missing file is P19-08. |
+| [Turkish](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-tr.zip) | 111 units. Papers 1–18, parts 1–8, 11 and 15 of Paper 19 and parts 1–2 of Paper 20. The first gap is P19-09. |
+| [Vietnamese](https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-vi.zip) | All 257 source units, including the bibliography, in German source order. The two 436-page readers and their assembled LaTeX are available in the Vietnamese edition. |
+
 ## Authors and provenance
 
 The mathematical works are by Emmy Noether and the co-authors named in them: Werner Schmeidler (Paper 17), R. Brauer (Paper 32), and R. Brauer and H. Hasse (Paper 38). B. L. van der Waerden prepared Paper 34 from Noether’s lectures of 1927/28. The 1929/30 lectures were written up by M. Deuring. Work 45 is by H. Kapferer, with a supplement written jointly with E. Noether. Original publication details, signatures and citations are given in the texts.
@@ -150,6 +173,8 @@ The notices below apply separately to the published editions. A dedication of th
 | Vietnamese | Noether’s own texts are out of copyright under the ordinary EU life-plus-70 term. See the US and contributor qualifications below. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
 
 ## Known differences between editions
+
+In Paper 20, the capital Greek letter Γ can disappear from formulas in the Russian, Ukrainian, Japanese, Korean and both Chinese PDFs. Compare the German text wherever a product, index or argument appears to be missing. In the translations, a note number may also continue across a paper boundary.
 
 Some papers were translated from an earlier English translation whose formulas differ from the German text in places:
 

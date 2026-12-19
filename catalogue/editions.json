@@ -1,6 +1,6 @@
 {
  "schema": "noether-translations-catalogue/1.0.0",
- "generated_utc": "2026-12-19T18:05:06Z",
+ "generated_utc": "2026-12-19T19:02:38Z",
  "corpus": {
   "author": "Emmy Noether (1882-1935)",
   "contents": "Papers 1-43; the lectures \"Algebra der hyperkomplexen Größen\" (winter semester 1929/30) written up by M. Deuring; H. Kapferer's paper with its supplement written jointly with E. Noether; bibliography and the lists of short communications, book reviews and books produced with Emmy Noether's participation.",
@@ -17,7 +17,9 @@
    "base text": "keeps the readings of the original printings; editorial notes discuss the readings in question",
    "text with emendations": "applies the editorial corrections; each is explained in an editorial note"
   },
-  "coverage_key": "The collection flag (complete) records the presence of the numbered works. Individual passages can be abridged. See the limitations for each edition."
+  "coverage_key": "The collection flag (complete) records the presence of the numbered works. Individual passages can be abridged. See the limitations for each edition.",
+  "working_texts": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether",
+  "notation": "In Paper 20, the capital Greek letter Γ can disappear from formulas in the Russian, Ukrainian, Japanese, Korean and both Chinese PDFs. Compare the German text wherever a product, index or argument appears to be missing. In the translations, a note number may also continue across a paper boundary."
  },
  "status_vocabulary": [
   "complete",
@@ -224,7 +226,14 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
-   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
+   "working_text": {
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-en.zip",
+    "scope": "Notes in Papers 2, 4, 5, 13 and 40. Compare the placement of notes and the numbering at the start of each paper.",
+    "sha256": "b28efbf42078fd58ea1d667d2e3e0d064a915700f865bfe8b0d1ec8bab29a332",
+    "bytes": 1450842,
+    "guide": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether"
+   }
   },
   {
    "id": "noether-fr",
@@ -332,7 +341,14 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
-   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
+   "working_text": {
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-fr.zip",
+    "scope": "Formulae and notes in Papers 24, 30 and 31. The texts differ in the mathematical displays as well as in note placement.",
+    "sha256": "e7f669a5d202e9fa02a2b9f695820fc0d53ae19491da1e66b29b501d9d3481eb",
+    "bytes": 1155046,
+    "guide": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether"
+   }
   },
   {
    "id": "noether-ko",
@@ -557,7 +573,14 @@
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026",
     "other": "Compilation and script-conversion program: OpenAI Codex GPT-5.6 Sol at reasoning effort ultra, 12 August 2026"
    },
-   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
+   "working_text": {
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-zh-Hans.zip",
+    "scope": "Paper 31, §§4–6, and readings in Papers 4, 13, 24, 31, 35 and 40. Compare formulae in both texts.",
+    "sha256": "3ab022f8b005a3f44c47f301cf1d87e874cc0c0df8c1d43d34b11e0f3421255c",
+    "bytes": 70553695,
+    "guide": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether"
+   }
   },
   {
    "id": "noether-zh-hant",
@@ -672,7 +695,14 @@
     "translation": "Generated from the Simplified Chinese text by the script-conversion program (opencc-python-reimplemented 0.1.7, s2t)",
     "corrections_and_typesetting": "As for the Simplified Chinese edition"
    },
-   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
+   "working_text": {
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-zh-Hant.zip",
+    "scope": "Paper 31, §§4–6, and readings in Papers 4, 13, 24, 31, 35 and 40. The Chinese translation underlies both scripts.",
+    "sha256": "651c4611380550e8b596f8ddf686fb40adf170fe1da34d758e8ddc4579cac39d",
+    "bytes": 560527,
+    "guide": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether"
+   }
   },
   {
    "id": "noether-es",
@@ -782,7 +812,14 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
-   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
+   "working_text": {
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-es.zip",
+    "scope": "Paper 31, §§4–6. The second text also has readings in Papers 2 and 30 and elsewhere. Check those passages and the note sequence against the German.",
+    "sha256": "3fed664e0972a9349282c58e70e4c2421411a8347813dda45e781bfab518019f",
+    "bytes": 1101391,
+    "guide": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether"
+   }
   },
   {
    "id": "noether-ru",
@@ -892,7 +929,14 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
-   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
+   "working_text": {
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-ru.zip",
+    "scope": "Papers 41–43 in full-length draft form. The other text has separate formula and note readings. Compare both for Papers 2, 4–6, 9, 13, 30 and 31.",
+    "sha256": "20033a9ab511324025f83c518feb870358b54215c44fcbadc82f2a0ed3a335b5",
+    "bytes": 1373370,
+    "guide": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether"
+   }
   },
   {
    "id": "noether-uk",
@@ -1002,7 +1046,14 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
-   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
+   "working_text": {
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-uk.zip",
+    "scope": "Full-length drafts of Papers 41–43. Notes and formulae elsewhere, particularly in Papers 2, 4–6, 9, 13, 30 and 31, still need comparison.",
+    "sha256": "0927ffbfb1d1b8f1ea96ae70bd4f36fe62ab205c0fe4315b33e861ba737b7cbf",
+    "bytes": 667765,
+    "guide": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether"
+   }
   },
   {
    "id": "noether-isv-latn",
@@ -1220,7 +1271,14 @@
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026",
     "other": "Cyrillic-script form of the Interslavic text"
    },
-   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
+   "working_text": {
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-isv-Cyrl.zip",
+    "scope": "An alternative Cyrillic text with different mathematical notation. The Latin-script reader remains a separate witness. Check the formulas and the extent of Papers 41–43.",
+    "sha256": "243f6f82a1842228b1c82f170430eb2e57b40490c1ac34d2aaac934d19006705",
+    "bytes": 641440,
+    "guide": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether"
+   }
   },
   {
    "id": "noether-ja",
@@ -1330,7 +1388,14 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
-   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
+   "working_text": {
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-ja.zip",
+    "scope": "Papers 40 and 41 and passages in Papers 13, 30, 32, 35 and 42. Check the end of each paper and the correspondence of its notes.",
+    "sha256": "332bdee37f9a441de8a293dcae1884ed738647dcfa9404738a1d32693da50b10",
+    "bytes": 1112387,
+    "guide": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether"
+   }
   },
   {
    "id": "noether-vi",
@@ -1430,7 +1495,14 @@
     "translation": "Gemini 4 Neon (Google) at extra high effort, under the coordination of F. Alderliefste (17 December 2026)",
     "corrections_and_typesetting": "Gemini 4 Neon (Google) at extra high effort (unit checks, dual-layer reconstruction, LuaLaTeX typesetting, and PDF margin checks, 17 December 2026)"
    },
-   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
+   "working_text": {
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-vi.zip",
+    "scope": "All 257 source units, including the bibliography, in German source order. The two 436-page readers and their assembled LaTeX are available in the Vietnamese edition.",
+    "sha256": "a29554d6b3d84459d3ffc7dfe267c4c762b053a870b27a08e6ac84d65ad0b176",
+    "bytes": 825820,
+    "guide": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether"
+   }
   },
   {
    "id": "noether-ar",
@@ -1494,7 +1566,14 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
-   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
+   "working_text": {
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-ar.zip",
+    "scope": "Papers 1–8 in two layers. Separate excerpts from Papers 19, 30 and 40 and the bibliography. The public partial text also has 50 of the 197 segments of Paper 9.",
+    "sha256": "a89908863de347f9a5854ca3a16ad522130e95e5b9d88d1e9074cde69cda2131",
+    "bytes": 280708,
+    "guide": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether"
+   }
   },
   {
    "id": "noether-fa",
@@ -1558,7 +1637,14 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
-   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
+   "working_text": {
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-fa.zip",
+    "scope": "Papers 1–8 in two layers. Separate excerpts from Papers 19, 21, 30 and 40. The public partial text also has 50 of the 197 segments of Paper 9.",
+    "sha256": "1b66b2ecdbcb1f134e5e184bc20cde7c14dc8bf5b7d3b0f489cfd8d9f8293307",
+    "bytes": 283966,
+    "guide": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether"
+   }
   },
   {
    "id": "noether-id",
@@ -1615,7 +1701,14 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
-   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
+   "working_text": {
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-id.zip",
+    "scope": "106 units. Papers 1–18 and parts 1–7 of 15 in Paper 19. The first missing file is P19-08.",
+    "sha256": "6d09b1f08278ed735e5854bd20aa5957e52632b23c9eeb07be6a93f6443cae0e",
+    "bytes": 332328,
+    "guide": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether"
+   }
   },
   {
    "id": "noether-tr",
@@ -1664,7 +1757,14 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "Source preparation: OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
-   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
+   "working_text": {
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/raw/refs/heads/main/working-texts/noether/noether-tr.zip",
+    "scope": "111 units. Papers 1–18, parts 1–8, 11 and 15 of Paper 19 and parts 1–2 of Paper 20. The first gap is P19-09.",
+    "sha256": "e255777fc76a55693b96d1f4d25a948fd442b8aee7f269ae73ad6eb6fee555cb",
+    "bytes": 361597,
+    "guide": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/working-texts/noether"
+   }
   }
  ],
  "known_differences_general": [
