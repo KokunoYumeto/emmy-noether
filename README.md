@@ -1,8 +1,8 @@
 # Emmy Noether — mathematical works in translation
 
-Editions of Emmy Noether's collected mathematical works: the German source text, twelve complete AI-translated editions in ten languages (Chinese and Interslavic each in two scripts), and partial translations in four more languages. Each complete edition contains papers 1-43; the lectures "Algebra der hyperkomplexen Größen" (winter semester 1929/30) written up by M. Deuring; H. Kapferer's paper with its supplement written jointly with E. Noether; bibliography and the lists of short communications, book reviews and books produced with Emmy Noether's participation.
+Editions of Emmy Noether's collected mathematical works: the German source text, twelve AI-translated collections in ten languages (Chinese and Interslavic each in two scripts), and partial translations in four more languages. Each collection includes papers 1-43; the lectures "Algebra der hyperkomplexen Größen" (winter semester 1929/30) written up by M. Deuring; H. Kapferer's paper with its supplement written jointly with E. Noether; bibliography and the lists of short communications, book reviews and books produced with Emmy Noether's participation.
 
-Every complete edition is published as two text layers, each as a PDF, a single editable LaTeX file and a source archive:
+Every collection is published as two text layers, each as a PDF, a single editable LaTeX file and a source archive:
 
 - **Base text** keeps the readings of the original printings; editorial notes discuss the readings in question.
 - **Text with emendations** applies the editorial corrections; each correction is explained in an editorial note.
@@ -21,8 +21,7 @@ built against some of these failures; the figures below are the measured ones fr
   varrho for sigma; Q for Omega; italic or calligraphic letters for Fraktur or sans-serif ones). Every formula is
   compared with the German text, and passages that rename are rewritten with the printed letters, words included.
 - **Formulas changed or dropped.** Exponents, indices, bars, signs and congruences drift, and table cells are lost or
-  merged. The formulas of every edition are synchronized with the German text, which itself was compared page by page
-  with the printed originals; what the automatic comparison cannot pair is decided by hand.
+  merged. Formula comparisons use the German transcription of the printed originals. Some editions retain different readings, listed below.
 - **Statements narrowed.** A lemma stated for sigma groups becomes a lemma for two groups; a formulation for every
   lambda is given only for lambda = 1. These passages are translated anew from the German.
 - **Passages reworked or garbled.** A translation rewrites an argument in its own way, or a passage loses its sense.
@@ -81,6 +80,8 @@ built against some of these failures; the figures below are the measured ones fr
 
 ## Read or download an edition
 
+The collection readers include Papers 1–43. Some passages are abridged. See [the differences by language](#known-differences-between-editions), especially for Papers 31 and 40–43. The [Vietnamese edition](https://github.com/KokunoYumeto/emmy-noether-vi) has two 436-page readers with editable sources.
+
 | Language | Base text | Text with emendations | Release |
 |---|---|---|---|
 | English | [PDF, 463 pp.](https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/01-noether-en-base.pdf) · [LaTeX](https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/02-noether-en-base.tex) · [sources ZIP](https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/03-noether-en-base-sources.zip) | [PDF, 468 pp.](https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/04-noether-en-emendations.pdf) · [LaTeX](https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/05-noether-en-emendations.tex) · [sources ZIP](https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/06-noether-en-emendations-sources.zip) | [noether-en-2026-11-15-r2](https://github.com/KokunoYumeto/emmy-noether-en/releases/tag/noether-en-2026-11-15-r2) · [repository](https://github.com/KokunoYumeto/emmy-noether-en) |
@@ -115,7 +116,7 @@ The German text of the works, compared page by page with the printed originals (
 
 ## Authors and provenance
 
-The mathematical works are by Emmy Noether and the co-authors named in them: Werner Schmeidler (Paper 17), R. Brauer (Paper 32), and R. Brauer and H. Hasse (Paper 38). The 1929/30 lectures were written up by M. Deuring. Work 45 is by H. Kapferer, with a supplement written jointly with E. Noether. Original publication details, signatures and citations are given in the texts.
+The mathematical works are by Emmy Noether and the co-authors named in them: Werner Schmeidler (Paper 17), R. Brauer (Paper 32), and R. Brauer and H. Hasse (Paper 38). B. L. van der Waerden prepared Paper 34 from Noether’s lectures of 1927/28. The 1929/30 lectures were written up by M. Deuring. Work 45 is by H. Kapferer, with a supplement written jointly with E. Noether. Original publication details, signatures and citations are given in the texts.
 
 All translations listed here are AI-translated.
 
@@ -139,6 +140,8 @@ All translations listed here are AI-translated.
 | Vietnamese | Gemini 4 Neon (Google) at extra high effort, under the coordination of Floris Alderliefste (17 December 2026) | Gemini 4 Neon (Google) at extra high effort (unit verification, dual-layer assembly, LuaLaTeX typesetting, and PDF margin checks, 17 December 2026) |
 
 ## Rights
+
+The notices below apply separately to the published editions. A dedication of the AI-produced work does not grant rights in the original articles, lecture accounts or supplements. The publication year of each text matters in the United States. For joint works, the death date of the last surviving co-author generally determines the EU term. Paper 34 includes van der Waerden’s own account of the lectures.
 
 | Edition | Rights statement of the edition |
 |---|---|
