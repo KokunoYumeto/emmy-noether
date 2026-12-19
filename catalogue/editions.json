@@ -1,6 +1,6 @@
 {
  "schema": "noether-translations-catalogue/1.0.0",
- "generated_utc": "2026-12-19T17:50:01+00:00",
+ "generated_utc": "2026-12-19T18:05:06Z",
  "corpus": {
   "author": "Emmy Noether (1882-1935)",
   "contents": "Papers 1-43; the lectures \"Algebra der hyperkomplexen Größen\" (winter semester 1929/30) written up by M. Deuring; H. Kapferer's paper with its supplement written jointly with E. Noether; bibliography and the lists of short communications, book reviews and books produced with Emmy Noether's participation.",
@@ -95,7 +95,7 @@
    "limitations": [
     "The PDFs have no bookmarks (outline)."
    ],
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced transcription, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced transcription, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs.",
    "repository": "https://github.com/KokunoYumeto/modern-latex-manuscripts",
    "edition_home": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/noether/2026-10-26/de",
    "release": "https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/noether-de-2026-10-26",
@@ -217,14 +217,14 @@
     "https://github.com/KokunoYumeto/emmy-noether-en/releases/tag/noether-en-2026-10-24-r2"
    ],
    "limitations": [
-    "Formulas: compared with the German source text, which follows Noether's printed pages, and brought into line with it: automatically where the comparison could be made, and by hand for the remaining formulas, including the layout of displays and tables and the letters that name the author's quantities. Some formulas still follow the earlier German transcription, mainly in passages that a translation renders in its own way; where the two differ, the German source text has the printed reading."
+    "Some formulas differ from the German, including letters, exponents and indices. A translation can also omit a formula. For a precise reading, consult the German text and the original printing."
    ],
    "edition_date": "2026-11-15",
    "production": {
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
   {
    "id": "noether-fr",
@@ -325,14 +325,14 @@
    ],
    "limitations": [
     "Parts of Papers 24, 30, 31 and 34 contain readings of an earlier English translation that differ from the German text.",
-    "Formulas: compared with the German source text, which follows Noether's printed pages, and brought into line with it: automatically where the comparison could be made, and by hand for the remaining formulas, including the layout of displays and tables and the letters that name the author's quantities. Some formulas still follow the earlier German transcription, mainly in passages that a translation renders in its own way; where the two differ, the German source text has the printed reading."
+    "Some formulas differ from the German, including letters, exponents and indices. A translation can also omit a formula. For a precise reading, consult the German text and the original printing."
    ],
    "edition_date": "2026-11-15",
    "production": {
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
   {
    "id": "noether-ko",
@@ -432,14 +432,14 @@
     "https://github.com/KokunoYumeto/emmy-noether-ko/releases/tag/v1.0.0"
    ],
    "limitations": [
-    "Formulas: compared with the German source text, which follows Noether's printed pages, and brought into line with it: automatically where the comparison could be made, and by hand for the remaining formulas, including the layout of displays and tables and the letters that name the author's quantities. Some formulas still follow the earlier German transcription, mainly in passages that a translation renders in its own way; where the two differ, the German source text has the printed reading."
+    "Some formulas differ from the German, including letters, exponents and indices. A translation can also omit a formula. For a precise reading, consult the German text and the original printing."
    ],
    "edition_date": "2026-11-15",
    "production": {
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
   {
    "id": "noether-zh-hans",
@@ -549,7 +549,7 @@
    "limitations": [
     "Papers 24, 31, 32 and 34 (and parts of 35 and 40) follow an earlier English translation whose formulas differ from the German text in places.",
     "Paper 38: a Fraktur 𝔭 may be printed as p.",
-    "Formulas: compared with the German source text, which follows Noether's printed pages, and brought into line with it: automatically where the comparison could be made, and by hand for the remaining formulas, including the layout of displays and tables and the letters that name the author's quantities. Some formulas still follow the earlier German transcription, mainly in passages that a translation renders in its own way; where the two differ, the German source text has the printed reading."
+    "Some formulas differ from the German, including letters, exponents and indices. A translation can also omit a formula. For a precise reading, consult the German text and the original printing."
    ],
    "edition_date": "2026-11-15",
    "production": {
@@ -557,7 +557,7 @@
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026",
     "other": "Compilation and script-conversion program: OpenAI Codex GPT-5.6 Sol at reasoning effort ultra, 12 August 2026"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
   {
    "id": "noether-zh-hant",
@@ -672,7 +672,7 @@
     "translation": "Generated from the Simplified Chinese text by the script-conversion program (opencc-python-reimplemented 0.1.7, s2t)",
     "corrections_and_typesetting": "As for the Simplified Chinese edition"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
   {
    "id": "noether-es",
@@ -774,7 +774,7 @@
     "Papers 23, 24, 30, 31, 32, 34 and 37 (and parts of 35 and 40) follow an earlier English translation whose formulas differ from the German text in places; in Paper 31, section 8.2 is shortened.",
     "Paper 2: three footnotes of the German text (the note on Σ₃ and the citations of Gordan–Kerschensteiner, pp. 92 and 134) are marked only by an asterisk or attached to a neighbouring sentence.",
     "Paper 20 and the 1929/30 lectures: some readings may differ from the German text.",
-    "Formulas: compared with the German source text, which follows Noether's printed pages, and brought into line with it: automatically where the comparison could be made, and by hand for the remaining formulas, including the layout of displays and tables and the letters that name the author's quantities. Some formulas still follow the earlier German transcription, mainly in passages that a translation renders in its own way; where the two differ, the German source text has the printed reading.",
+    "Some formulas differ from the German, including letters, exponents and indices. A translation can also omit a formula. For a precise reading, consult the German text and the original printing.",
     "The PDFs have no bookmarks (outline)."
    ],
    "edition_date": "2026-11-15",
@@ -782,7 +782,7 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
   {
    "id": "noether-ru",
@@ -884,7 +884,7 @@
     "Papers 23, 24, 30, 31, 32, 34, 37 and 41–43 (and parts of 35 and 40) follow an earlier English translation whose formulas differ from the German text in places.",
     "Paper 43 is a shortened text, about a third of the full paper; Papers 41 and 42 are shortened to about four fifths.",
     "Paper 2: three footnotes of the German text (the note on Σ₃ and the citations of Gordan–Kerschensteiner, pp. 92 and 134) are marked only by an asterisk or attached to a neighbouring sentence.",
-    "Formulas: compared with the German source text, which follows Noether's printed pages, and brought into line with it: automatically where the comparison could be made, and by hand for the remaining formulas, including the layout of displays and tables and the letters that name the author's quantities. Some formulas still follow the earlier German transcription, mainly in passages that a translation renders in its own way; where the two differ, the German source text has the printed reading.",
+    "Some formulas differ from the German, including letters, exponents and indices. A translation can also omit a formula. For a precise reading, consult the German text and the original printing.",
     "The PDFs have no bookmarks (outline)."
    ],
    "edition_date": "2026-11-15",
@@ -892,7 +892,7 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
   {
    "id": "noether-uk",
@@ -994,7 +994,7 @@
     "Papers 23, 24, 30, 31, 32, 34, 37 and 41–43 (and parts of 35 and 40) follow an earlier English translation whose formulas differ from the German text in places.",
     "Paper 43 is a shortened text, about a third of the full paper; Papers 41 and 42 are shortened to about four fifths.",
     "Paper 2: three footnotes of the German text (the note on Σ₃ and the citations of Gordan–Kerschensteiner, pp. 92 and 134) are marked only by an asterisk or attached to a neighbouring sentence.",
-    "Formulas: compared with the German source text, which follows Noether's printed pages, and brought into line with it: automatically where the comparison could be made, and by hand for the remaining formulas, including the layout of displays and tables and the letters that name the author's quantities. Some formulas still follow the earlier German transcription, mainly in passages that a translation renders in its own way; where the two differ, the German source text has the printed reading.",
+    "Some formulas differ from the German, including letters, exponents and indices. A translation can also omit a formula. For a precise reading, consult the German text and the original printing.",
     "The PDFs have no bookmarks (outline)."
    ],
    "edition_date": "2026-11-15",
@@ -1002,7 +1002,7 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
   {
    "id": "noether-isv-latn",
@@ -1104,7 +1104,7 @@
     "Papers 23, 24, 30, 31, 32, 34, 37 and 41–43 (and parts of 35 and 40) follow an earlier English translation whose formulas differ from the German text in places.",
     "Paper 43 is a shortened text, about a third of the full paper; Papers 41 and 42 are shortened to about four fifths.",
     "Paper 2: three footnotes of the German text (the note on Σ₃ and the citations of Gordan–Kerschensteiner, pp. 92 and 134) are marked only by an asterisk or attached to a neighbouring sentence.",
-    "Formulas: compared with the German source text, which follows Noether's printed pages, and brought into line with it: automatically where the comparison could be made, and by hand for the remaining formulas, including the layout of displays and tables and the letters that name the author's quantities. Some formulas still follow the earlier German transcription, mainly in passages that a translation renders in its own way; where the two differ, the German source text has the printed reading.",
+    "Some formulas differ from the German, including letters, exponents and indices. A translation can also omit a formula. For a precise reading, consult the German text and the original printing.",
     "The PDFs have no bookmarks (outline)."
    ],
    "edition_date": "2026-11-15",
@@ -1112,7 +1112,7 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
   {
    "id": "noether-isv-cyrl",
@@ -1220,7 +1220,7 @@
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026",
     "other": "Cyrillic-script form of the Interslavic text"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
   {
    "id": "noether-ja",
@@ -1322,7 +1322,7 @@
     "Papers 32, 34 and 40 (and parts of 30, 35, 41 and 42) follow an earlier English translation whose formulas differ from the German text in places; Papers 40 and 41 are shortened to about three quarters.",
     "Paper 2: the footnote on Σ₃ is attached to a neighbouring sentence; its place in the display carries only the mark *).",
     "Papers 10, 13 and 38: some readings may differ from the German text.",
-    "Formulas: compared with the German source text, which follows Noether's printed pages, and brought into line with it: automatically where the comparison could be made, and by hand for the remaining formulas, including the layout of displays and tables and the letters that name the author's quantities. Some formulas still follow the earlier German transcription, mainly in passages that a translation renders in its own way; where the two differ, the German source text has the printed reading.",
+    "Some formulas differ from the German, including letters, exponents and indices. A translation can also omit a formula. For a precise reading, consult the German text and the original printing.",
     "The PDFs have no bookmarks (outline)."
    ],
    "edition_date": "2026-11-15",
@@ -1330,7 +1330,7 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra, 23–24 October 2026; Claude Opus 5.5 at effort max (Anthropic), 26–27 October 2026"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
   {
    "id": "noether-vi",
@@ -1417,7 +1417,7 @@
     "sha256": "a842bd18bee93f9a12bca4483cb47a4e1df737e6825f5e70fe57363367ef2fd9"
    },
    "translation_basis": "Translated directly from the German release noether-de-2026-10-26 (05-noether-de-emendations.tex, compared page by page with Noether's original printings); base layer reconstructed by reversing 231 mathematical, structural, and reference emendations back to 02-noether-de-base.tex.",
-   "authorship": "AI-translated by Gemini 4 Neon (Google) at extra high effort, under the coordination of Floris Alderliefste (17 December 2026). Unit verification, dual-layer assembly, LuaLaTeX typesetting, and PDF margin checks: Gemini 4 Neon (Google) at extra high effort (17 December 2026). German source authority (noether-de-2026-10-26) and 257-unit splitter: Claude Opus 5.5 (Anthropic) at effort max.",
+   "authorship": "AI-translated by Gemini 4 Neon (Google) at extra high effort, under the coordination of F. Alderliefste (17 December 2026). Unit verification, dual-layer assembly, LuaLaTeX typesetting, and PDF margin checks: Gemini 4 Neon (Google) at extra high effort (17 December 2026). German source authority (noether-de-2026-10-26) and 257-unit splitter: Claude Opus 5.5 (Anthropic) at effort max.",
    "rights": "README, RIGHTS.md and release notes: Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under CC0 1.0. The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors (W. Schmeidler, R. Brauer, H. Hasse) are not covered by this statement; their rights remain with their authors or heirs. Distribution rests on a presumption of no objection, with no new blanket licence.",
    "earlier_editions": [
     "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/noether/2026-10-24/vi"
@@ -1427,10 +1427,10 @@
    ],
    "edition_date": "2026-12-17",
    "production": {
-    "translation": "Gemini 4 Neon (Google) at extra high effort, under the coordination of Floris Alderliefste (17 December 2026)",
+    "translation": "Gemini 4 Neon (Google) at extra high effort, under the coordination of F. Alderliefste (17 December 2026)",
     "corrections_and_typesetting": "Gemini 4 Neon (Google) at extra high effort (unit checks, dual-layer reconstruction, LuaLaTeX typesetting, and PDF margin checks, 17 December 2026)"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
   {
    "id": "noether-ar",
@@ -1494,7 +1494,7 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
   {
    "id": "noether-fa",
@@ -1558,7 +1558,7 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
   {
    "id": "noether-id",
@@ -1615,7 +1615,7 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   },
   {
    "id": "noether-tr",
@@ -1664,11 +1664,11 @@
     "translation": "mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra)",
     "corrections_and_typesetting": "Source preparation: OpenAI Codex GPT-6 Astra at reasoning effort ultra"
    },
-   "rights_summary": "Emmy Noether (d. 1935): her writings are in the public domain in the EU and wherever the term ends 70 years after the author's death; in the US her papers first published in 1931 or later stay protected until 95 years after publication (the 1931 papers become free on 1 January 2027); CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
+   "rights_summary": "Noether died in 1935. The ordinary EU term for her own texts has expired. In the US, works published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. Check other contributors separately. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions are not covered and their rights stay with their authors or heirs."
   }
  ],
  "known_differences_general": [
-  "Formulas: compared with the German source text, which follows Noether's printed pages, and brought into line with it: automatically where the comparison could be made, and by hand for the remaining formulas, including the layout of displays and tables and the letters that name the author's quantities. Some formulas still follow the earlier German transcription, mainly in passages that a translation renders in its own way; where the two differ, the German source text has the printed reading.",
+  "Some formulas differ from the German, including letters, exponents and indices. A translation can also omit a formula. For a precise reading, consult the German text and the original printing.",
   "Paper 30: the notation may differ between editions in places."
  ]
 }

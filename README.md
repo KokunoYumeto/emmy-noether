@@ -16,27 +16,13 @@ translations are AI translations, and the corrections, checks and typesetting we
 mathematics fails in known ways, and a reader is right to expect them. The editions went through several rounds, each
 built against some of these failures; the figures below are the measured ones from our working records.
 
-**The failure modes, and what we do about each**
-- **Letters renamed.** A translation writes its own letters for the author's quantities (N_1, N_2 for N_i, L_i;
-  varrho for sigma; Q for Omega; italic or calligraphic letters for Fraktur or sans-serif ones). Every formula is
-  compared with the German text, and passages that rename are rewritten with the printed letters, words included.
-- **Formulas changed or dropped.** Exponents, indices, bars, signs and congruences drift, and table cells are lost or
-  merged. Formula comparisons use the German transcription of the printed originals. Some editions retain different readings, listed below.
-- **Statements narrowed.** A lemma stated for sigma groups becomes a lemma for two groups; a formulation for every
-  lambda is given only for lambda = 1. These passages are translated anew from the German.
-- **Passages reworked or garbled.** A translation rewrites an argument in its own way, or a passage loses its sense.
-  Such passages are translated anew from the German.
-- **Sentences and displays dropped.** A sentence with formulas, or a display, has no counterpart. It is added from the
-  German.
-- **Earlier translations carried over.** In some editions Papers 23-43 were made from an earlier English translation,
-  not from the German; formulas there are brought into line with the German, and new translations from the German are
-  planned (see "What is still open").
-- **Layout breaking displays.** A table set as a list, rows run together, displays running into the margin. Tables are
-  set as printed, and every PDF is checked: overfull lines are counted in the build log (nothing may stick out more than
-  about 2pt), the ink is scanned on every page, and pages are rendered and looked at.
-- **Edits that break the text.** A correction can bring in the German file's own macros or unbalanced groups. Every
-  change passes a release filter (structure, braces, environments and commands per line; displays and retranslated
-  passages kept or reverted whole); what fails stays as before and is listed.
+**Reading the formulas and the translations**
+
+A change of letter can change the assertion. A subscript can switch from *n* to *r*, a Fraktur letter can become an ordinary italic, and a missing quantifier can make a theorem appear weaker. Comparisons with the German printing also reveal missing sentences, footnotes and displays.
+
+In the French and Spanish versions of Paper 30, check the letters naming the quantities and the subscripts against the German. In the Chinese version of Paper 24, check the exponents and the distinction between a positive and a nonnegative integer. The [differences by language](#known-differences-between-editions) identify further passages, including earlier translations made through English.
+
+The base text preserves the readings of the printing. The edition with emendations gives editorial readings and explains them in notes. Formula comparisons, structural tests and checks of display widths cannot establish the accuracy of a whole translation.
 
 **The rounds, with the models and their settings**
 1. **First pass (July and August 2026; first releases 13-22 August).** The German text was transcribed by AI from the printed originals (German
@@ -50,7 +36,7 @@ built against some of these failures; the figures below are the measured ones fr
    (kept in the base text, corrected in the text with emendations) and 383 rejected; every printed page was then
    compared by Claude Opus 5.5 at effort max, which added 651 corrections of its own. The result is the German release
    noether-de-2026-10-26 in two layers.
-4. **The corrections carried into every translation, 26-27 October 2026 (rounds r3 to r7):** Claude Opus 5.5 at effort
+4. **Corrections to the translations available on 26-27 October 2026 (rounds r3 to r7):** Claude Opus 5.5 at effort
    max, with one Claude Opus 5.5 agent at effort max per edition family for the hand rounds. Formulas were synchronized
    automatically where the comparison could pair them, then by hand: the r6 hand round edited 458 entries (about 1,500
    lines with the twin editions), found 141 already right and deferred the rest; the r7 round changed 2,570 lines
@@ -137,7 +123,7 @@ All translations listed here are AI-translated.
 | Persian | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra) |
 | Indonesian | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | OpenAI Codex (GPT-6 Astra, reasoning effort ultra) |
 | Turkish | mostly GPT-5.6 Sol (OpenAI Codex, reasoning effort ultra) | Source preparation: OpenAI Codex (GPT-6 Astra, reasoning effort ultra) |
-| Vietnamese | Gemini 4 Neon (Google) at extra high effort, under the coordination of Floris Alderliefste (17 December 2026) | Gemini 4 Neon (Google) at extra high effort (unit verification, dual-layer assembly, LuaLaTeX typesetting, and PDF margin checks, 17 December 2026) |
+| Vietnamese | Gemini 4 Neon (Google) at extra high effort, under the coordination of F. Alderliefste (17 December 2026) | Gemini 4 Neon (Google) at extra high effort (unit verification, dual-layer assembly, LuaLaTeX typesetting, and PDF margin checks, 17 December 2026) |
 
 ## Rights
 
@@ -145,23 +131,23 @@ The notices below apply separately to the published editions. A dedication of th
 
 | Edition | Rights statement of the edition |
 |---|---|
-| German (source text) | Emmy Noether's writings in the public domain; CC0 1.0 for the AI-produced transcription, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
-| English | Emmy Noether's writings in the public domain; CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
-| French | Emmy Noether's writings in the public domain; CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
-| Korean | Emmy Noether's writings in the public domain; CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
-| Chinese, Simplified | Emmy Noether's writings in the public domain; CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status; bundled Noto fonts under SIL OFL 1.1. |
-| Chinese, Traditional characters | Emmy Noether's writings in the public domain; CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
-| Spanish | Emmy Noether's writings in the public domain; CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
-| Russian | Emmy Noether's writings in the public domain; CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
-| Ukrainian | Emmy Noether's writings in the public domain; CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
-| Interslavic, Latin script | Emmy Noether's writings in the public domain; CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
-| Interslavic, Cyrillic script | Emmy Noether's writings in the public domain; CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
-| Japanese | Emmy Noether's writings in the public domain; CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
+| German (source text) | Noether’s own texts are out of copyright under the ordinary EU life-plus-70 term. See the US and contributor qualifications below. CC0 1.0 for the AI-produced transcription, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
+| English | Noether’s own texts are out of copyright under the ordinary EU life-plus-70 term. See the US and contributor qualifications below. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
+| French | Noether’s own texts are out of copyright under the ordinary EU life-plus-70 term. See the US and contributor qualifications below. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
+| Korean | Noether’s own texts are out of copyright under the ordinary EU life-plus-70 term. See the US and contributor qualifications below. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
+| Chinese, Simplified | Noether’s own texts are out of copyright under the ordinary EU life-plus-70 term. See the US and contributor qualifications below. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status; bundled Noto fonts under SIL OFL 1.1. |
+| Chinese, Traditional characters | Noether’s own texts are out of copyright under the ordinary EU life-plus-70 term. See the US and contributor qualifications below. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
+| Spanish | Noether’s own texts are out of copyright under the ordinary EU life-plus-70 term. See the US and contributor qualifications below. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
+| Russian | Noether’s own texts are out of copyright under the ordinary EU life-plus-70 term. See the US and contributor qualifications below. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
+| Ukrainian | Noether’s own texts are out of copyright under the ordinary EU life-plus-70 term. See the US and contributor qualifications below. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
+| Interslavic, Latin script | Noether’s own texts are out of copyright under the ordinary EU life-plus-70 term. See the US and contributor qualifications below. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
+| Interslavic, Cyrillic script | Noether’s own texts are out of copyright under the ordinary EU life-plus-70 term. See the US and contributor qualifications below. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
+| Japanese | Noether’s own texts are out of copyright under the ordinary EU life-plus-70 term. See the US and contributor qualifications below. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
 | Arabic | Rights with their holders; distributed on a presumption of no objection; no new licence; repository LICENSE: CC0 1.0 for project-created material. |
 | Persian | Rights with their holders; distributed on a presumption of no objection; no new licence; repository LICENSE: CC0 1.0 for project-created material. |
 | Indonesian | Rights with their holders; distributed on a presumption of no objection; no new licence; repository LICENSE: CC0 1.0 for project-created material. |
 | Turkish | Rights with their holders; distributed on a presumption of no objection; no new licence; repository LICENSE: CC0 1.0 for project-created material. |
-| Vietnamese | Emmy Noether's writings in the public domain; CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
+| Vietnamese | Noether’s own texts are out of copyright under the ordinary EU life-plus-70 term. See the US and contributor qualifications below. CC0 1.0 for the AI-produced translation, corrections and typesetting; the lectures written up by M. Deuring, H. Kapferer's work and the coauthors' contributions keep their own status. |
 
 ## Known differences between editions
 
@@ -177,7 +163,7 @@ Some papers were translated from an earlier English translation whose formulas d
 
 Further differences:
 
-- Formulas: compared with the German source text, which follows Noether's printed pages, and brought into line with it: automatically where the comparison could be made, and by hand for the remaining formulas, including the layout of displays and tables and the letters that name the author's quantities. Some formulas still follow the earlier German transcription, mainly in passages that a translation renders in its own way; where the two differ, the German source text has the printed reading.
+- Some formulas differ from the German, including letters, exponents and indices. A translation can also omit a formula. For a precise reading, consult the German text and the original printing.
 - Paper 2: in the Spanish, Russian, Ukrainian and Interslavic editions, three footnotes of the German text (the note on Σ₃ and the citations of Gordan–Kerschensteiner, pp. 92 and 134) are marked only by an asterisk or attached to a neighbouring sentence; in the Japanese edition this applies to the note on Σ₃.
 - Paper 30: the notation may differ between editions in places.
 - Japanese: some readings in Papers 10, 13 and 38 may differ from the German text.
@@ -190,9 +176,13 @@ The PDFs of the following editions have no bookmarks: Spanish; Russian; Ukrainia
 
 [`catalogue/editions.json`](catalogue/editions.json) records every edition with its files, sizes, SHA-256 checksums, page counts, coverage, authorship and rights statements. The [edition chooser](index.html) is generated from the same data.
 
-## Licence of this page
+## Rights in the texts and editions
 
-Emmy Noether died in 1935, so her writings are in the public domain in the European Union and wherever the term of protection ends 70 years after the author's death. In the United States, her papers first published in 1931 or later remain protected until 95 years after publication (the papers of 1931 become free on 1 January 2027). To the extent the publisher holds any rights in the AI-produced translation, corrections and typesetting, they are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The lectures written up by M. Deuring, the work of H. Kapferer and the contributions of the named coauthors are not covered by this statement; their rights remain with their authors or heirs.
+Noether died in 1935. The [ordinary EU term](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32006L0116) has expired for works written by her alone. Joint works, separately authored contributions and later editions require their own assessment. This includes the contributions of Werner Schmeidler, Richard Brauer and Helmut Hasse, the accounts by B. L. van der Waerden and M. Deuring, and H. Kapferer’s paper and joint supplement.
+
+In the United States, texts published through 1930 are in the public domain. Later publications can remain protected for 95 years from publication. See the US Copyright Office on [duration](https://www.copyright.gov/circs/circ22.pdf) and [foreign works](https://www.copyright.gov/circs/circ38b.pdf).
+
+The publisher dedicates any rights it holds in the AI-produced transcription, translation, corrections and typesetting to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The dedication has no effect on rights in the underlying texts or contributions by others. The individual editions retain their own notices.
 
 ## Support
 
