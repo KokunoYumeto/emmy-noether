@@ -59,10 +59,23 @@ The base text preserves the readings of the printing. The edition with emendatio
 **What is still open**
 - New translations from the German of Papers 23-43 where an edition still rests on the earlier English translation
   (Spanish, Russian, Ukrainian, Interslavic, Chinese; parts of French and Japanese).
+  Papers 23-31, 33, 35 and 36 are corrected against the German in the [selected papers of 22 December 2026](#selected-papers-19071930)
+  (all of these languages but Interslavic); the collected editions do not have these corrections yet.
 - The 1,418 lines the release filter holds, Paper 2 footnote marks in some editions, and in the Korean edition the
   displays (2.)-(4.) of the Paper 2 footnote, which the release check cannot yet place.
 - The partial translations (Arabic, Persian, Indonesian, Turkish) have not been through these rounds.
 - No translation has been reviewed by a person. Corrections are welcome as GitHub issues.
+
+## Selected papers 1907–1930
+
+Thirty-three papers (1–16, 18–31, 33, 35 and 36) in the German original and in translations into English, Spanish, French, Russian, Ukrainian, Vietnamese, Chinese (simplified and traditional characters), Japanese and Korean, in one linked PDF; the same texts are also published in two volumes. Every paper is linked across the languages, and the printed page numbers in the margin lead to the same passage in the German. Each language has its own contents, a glossary with references to mathematical literature in that language, and a guide to the notation.
+
+- **All languages in one PDF:** [3,260 pp. (53 MB)](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-22/noether-selected-papers-1907-1930.pdf) · [LaTeX sources (ZIP)](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-22/noether-selected-papers-1907-1930-latex.zip)
+- **Volume 1**, German, English, Spanish, French, Russian, Ukrainian, Vietnamese: [PDF, 2,210 pp.](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-22/noether-selected-papers-1907-1930-volume-1-es-fr-ru-uk-vi.pdf) · [Hexagon 2612.03292](https://hexagonmath.org/2612.03292)
+- **Volume 2**, German, English, Chinese (both scripts), Japanese, Korean: [PDF, 1,678 pp.](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-22/noether-selected-papers-1907-1930-volume-2-zh-ja-ko.pdf)
+- [Release of 22 December 2026 with checksums](https://github.com/KokunoYumeto/emmy-noether/releases/tag/noether-selected-2026-12-22)
+
+For this volume Claude Opus 5.6 at effort extra high read every one of these papers in Spanish, French, Russian, Ukrainian, Vietnamese, Chinese, Japanese and Korean whole beside the German and corrected it. For these 33 papers the volume has the newer text. The collected editions below hold Papers 1–43 and keep the text of their release dates until they take over the corrections.
 
 ## Read or download an edition
 
@@ -175,6 +188,8 @@ The notices below apply separately to the published editions. A dedication of th
 ## Known differences between editions
 
 In Paper 20, the capital Greek letter Γ can disappear from formulas in the Russian, Ukrainian, Japanese, Korean and both Chinese PDFs. Compare the German text wherever a product, index or argument appears to be missing. In the translations, a note number may also continue across a paper boundary.
+
+This section describes the collected editions. In the [selected papers 1907–1930](#selected-papers-19071930) the texts were read whole against the German in December 2026.
 
 Some papers were translated from an earlier English translation whose formulas differ from the German text in places:
 
