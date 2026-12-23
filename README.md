@@ -68,10 +68,20 @@ The base text preserves the readings of the printing. The edition with emendatio
 
 ## Selected papers 1907–1930
 
+**New on 23 December 2026: the English, unstiffened and revoiced.** The first English version of these papers was accurate, but often stiff, and it did not always sound like Emmy Noether. The running text and the notes were therefore translated again from the German, so that her voice comes through. The two versions say the same thing; the differences are not corrections of errors.
+
+- **German and English in one linked PDF:** [636 pp.](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-23/noether-selected-papers-1907-1930-german-english.pdf) · [LaTeX sources (ZIP)](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-23/noether-selected-papers-1907-1930-german-english-latex.zip)
+- **Before and after:** [passages side by side](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-23/noether-before-and-after.pdf), her German, the first English and the English now (7 pp.)
+- [Release of 23 December 2026 with checksums](https://github.com/KokunoYumeto/emmy-noether/releases/tag/noether-selected-2026-12-23)
+
+The German has its stressed words back in 196 places where the print sets them in italics or with wider spacing, and 237 misprints of the print are marked and listed. The LaTeX archive tells how the edition was made: the models with their settings and costs, the instructions as they were sent, what we tried, and a guide for doing the same with another book or another language.
+
+### In all languages, 22 December 2026
+
 Thirty-three papers (1–16, 18–31, 33, 35 and 36) in the German original and in translations into English, Spanish, French, Russian, Ukrainian, Vietnamese, Chinese (simplified and traditional characters), Japanese and Korean, in one linked PDF; the same texts are also published in two volumes. Every paper is linked across the languages, and the printed page numbers in the margin lead to the same passage in the German. Each language has its own contents, a glossary with references to mathematical literature in that language, and a guide to the notation.
 
 - **All languages in one PDF:** [3,260 pp. (53 MB)](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-22/noether-selected-papers-1907-1930.pdf) · [LaTeX sources (ZIP)](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-22/noether-selected-papers-1907-1930-latex.zip)
-- **Volume 1**, German, English, Spanish, French, Russian, Ukrainian, Vietnamese: [PDF, 2,210 pp.](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-22/noether-selected-papers-1907-1930-volume-1-es-fr-ru-uk-vi.pdf) · [Hexagon 2612.03292](https://hexagonmath.org/2612.03292)
+- **Volume 1**, German, English, Spanish, French, Russian, Ukrainian, Vietnamese: [PDF, 2,210 pp.](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-22/noether-selected-papers-1907-1930-volume-1-es-fr-ru-uk-vi.pdf) · [Hexagon 2612.03292v3](https://hexagonmath.org/2612.03292v3)
 - **Volume 2**, German, English, Chinese (both scripts), Japanese, Korean: [PDF, 1,678 pp.](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-22/noether-selected-papers-1907-1930-volume-2-zh-ja-ko.pdf) · [Hexagon 2612.05784](https://hexagonmath.org/2612.05784)
 - [Release of 22 December 2026 with checksums](https://github.com/KokunoYumeto/emmy-noether/releases/tag/noether-selected-2026-12-22)
 
