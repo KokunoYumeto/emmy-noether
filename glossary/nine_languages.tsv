@@ -1,0 +1,113 @@
+number	German	Spanish	French	Russian	Ukrainian	Vietnamese	Chinese	Japanese	Korean
+1	absolut irreduzibel	absolutamente irreducible	absolument irréductible	абсолютно неприводимый	абсолютно незвідний	bất khả quy tuyệt đối	绝对不可约	絶対既約	절대기약
+2	absolut vollständiges System	sistema absolutamente completo	système absolument complet	абсолютно полная система	абсолютно повна система	hệ đầy đủ tuyệt đối	绝对完备系统	絶対的完全系	절대 완전계
+3	algebraisch unabhängigen	algebraicamente independiente	algébriquement indépendant	алгебраически независимый	алгебраїчно незалежний	độc lập đại số	代数无关	代数的に独立	대수적으로 독립
+4	algebraischen Funktionen	función algebraica	fonction algébrique	алгебраическая функция	алгебраїчна функція	hàm đại số	代数函数	代数関数	대수함수
+5	binärer Formen	forma binaria	forme binaire	бинарная форма	бінарна форма	dạng hai biến	二元型	二元形式	이원형식
+6	Charakteristik	característica	caractéristique	характеристика	характеристика	đặc số	特征	標数	표수
+7	charakteristischen Funktion	función característica	fonction caractéristique	характеристическая функция	характеристична функція	hàm đặc trưng	特征函数	特性関数	특성함수
+8	Darstellungstheorie	teoría de representaciones	théorie des représentations	теория представлений	теорія зображень	lý thuyết biểu diễn	表示论	表現論	표현론
+9	Differente	diferente	différente	дифферента	диферента	điferent	共轭差积	共役差積	디퍼런트
+10	Differentialausdrücke	expresión diferencial	expression différentielle	дифференциальное выражение	диференціальний вираз	biểu thức vi phân	微分表达式	微分式	미분식
+11	Differentialinvarianten	invariante diferencial	invariant différentiel	дифференциальный инвариант	диференціальний інваріант	bất biến vi phân	微分不变量	微分不変式	미분불변식
+12	Diskriminante	discriminante	discriminant	дискриминант	дискримінант	biệt thức	判别式	判別式	판별식
+13	Divergenzrelationen	relación de divergencia	relation de divergence	дивергентное соотношение	дивергентне співвідношення	hệ thức phân kỳ	散度关系	発散関係	발산관계
+14	Doppelkettensatz	doble condición de cadena	condition de double chaîne	условие двойной цепи	умова подвійного ланцюга	định lý dây chuyền kép	双链条件	二重鎖条件	이중사슬조건
+15	Einheitselement	elemento unidad	élément unité	единичный элемент	одиничний елемент	phần tử đơn vị	单位元	単位元	단위원
+16	Einheitsideal	ideal unidad	idéal unité	единичный идеал	одиничний ідеал	iđêan đơn vị	单位理想	単位イデアル	단위아이디얼
+17	Elementarteiler	divisor elemental	diviseur élémentaire	элементарный делитель	елементарний дільник	ước sơ cấp	初等因子	単因子	기본인자
+18	Eliminationstheorie	teoría de la eliminación	théorie de l'élimination	теория исключения	теорія виключення	lý thuyết khử	消去理论	消去理論	소거론
+19	Endlichkeitssatz	teorema de finitud	théorème de finitude	теорема конечности	теорема скінченності	định lý hữu hạn	有限性定理	有限性定理	유한성 정리
+20	Entwicklung nach Polaren	desarrollo según polares	développement suivant les polaires	разложение по полярам	розклад за полярами	khai triển theo các cực	按极式展开	極形式による展開	편극에 따른 전개
+21	Erhaltungssätze	ley de conservación	loi de conservation	закон сохранения	закон збереження	định luật bảo toàn	守恒律	保存則	보존법칙
+22	Erzeugendensystem	sistema de generadores	système générateur	система образующих	система твірних	hệ sinh	生成元系	生成系	생성계
+23	Faltungsprozeß	proceso de plegamiento	procédé de contraction	процесс свертки	процес згортання	quá trình co	缩并过程	折り畳み過程	축약 과정
+24	Form	forma	forme	форма	форма	dạng	型	形式	형식
+25	Formale Variationsrechnung	cálculo formal de variaciones	calcul formel des variations	формальное вариационное исчисление	формальне варіаційне числення	phép tính biến phân hình thức	形式变分法	形式的変分法	형식적 변분법
+26	Formenreihe	sucesión de formas	série de formes	ряд форм	ряд форм	dãy dạng	型列	形式列	형식열
+27	Formensystem	sistema de formas	système de formes	система форм	система форм	hệ dạng	型系统	形式系	형식계
+28	Funktionenkörpers	cuerpo de funciones	corps de fonctions	функциональное поле	функціональне поле	trường hàm	函数域	関数体	함수체
+29	Galoisschen Resolvente	resolvente de Galois	résolvante de Galois	резольвента Галуа	резольвента Галуа	giải thức Galois	Galois 预解式	Galois リゾルベント	Galois 분해식
+30	ganz abgeschlossen	íntegramente cerrado	intégralement clos	целозамкнутый	цілозамкнений	đóng nguyên	整闭	整閉	정수적으로 닫힌
+31	ganz in bezug auf	entero respecto de	entier relativement à	целый над	цілий над	nguyên đối với	关于…为整	…に関して整	…에 대하여 정수적
+32	ganze rationale Darstellung	representación racional entera	représentation rationnelle entière	целое рациональное представление	ціле раціональне подання	biểu diễn hữu tỷ nguyên	整有理表示	整有理的表示	다항식 표현
+33	ganze rationale Funktionen	función racional entera	fonction rationnelle entière	целая рациональная функция	ціла раціональна функція	hàm hữu tỷ nguyên	整有理函数	整有理関数	다항함수
+34	ganzen algebraischen Zahlen	entero algebraico	entier algébrique	целое алгебраическое число	ціле алгебраїчне число	số nguyên đại số	代数整数	代数的整数	대수적 정수
+35	ganzen rationalen (absoluten) Invariante	invariante racional entero (absoluto)	invariant rationnel entier (absolu)	целый рациональный (абсолютный) инвариант	цілий раціональний (абсолютний) інваріант	bất biến hữu tỷ nguyên (tuyệt đối)	整有理(绝对)不变量	整有理(絶対)不変式	다항 (절대)불변식
+36	Grad	grado	degré	степень	степінь	bậc	次数	次数	차수
+37	Gruppen mit Operatoren	grupo con operadores	groupe à opérateurs	группа с операторами	група з операторами	nhóm có toán tử	带算子的群	作用素をもつ群	연산자를 가진 군
+38	Gruppencharaktere	carácter de grupo	caractère de groupe	характер группы	характер групи	đặc trưng nhóm	群特征标	群指標	군 지표
+39	Gruppenrings	anillo de grupo	anneau de groupe	групповое кольцо	групове кільце	vành nhóm	群环	群環	군환
+40	größten gemeinsamen Teiler	máximo común divisor	plus grand commun diviseur	наибольший общий делитель	найбільший спільний дільник	ước chung lớn nhất	最大公因子	最大公約数	최대공약수
+41	Hauptideal	ideal principal	idéal principal	главный идеал	головний ідеал	iđêan chính	主理想	主イデアル	주아이디얼
+42	Hauptordnung	orden principal	ordre principal	главный порядок	головний порядок	trật tự chính	主阶	主オーダー	주오더
+43	Hilbertschen Irreduzibilitätssatz	teorema de irreducibilidad de Hilbert	théorème d'irréductibilité de Hilbert	теорема Гильберта о неприводимости	теорема Гільберта про незвідність	định lý bất khả quy Hilbert	Hilbert 不可约性定理	Hilbert の既約性定理	Hilbert의 기약성 정리
+44	hyperkomplexen Systemen	sistema hipercomplejo	système hypercomplexe	гиперкомплексная система	гіперкомплексна система	hệ siêu phức	超复系	超複素系	초복소수계
+45	Idealbasis	base de ideal	base d'idéal	базис идеала	базис ідеалу	cơ sở iđêan	理想基	イデアル基底	아이디얼 기저
+46	infinitesimale Transformation	transformación infinitesimal	transformation infinitésimale	инфинитезимальное преобразование	інфінітезимальне перетворення	phép biến đổi vô cùng bé	无穷小变换	無限小変換	무한소변환
+47	Integritätsbasis	base de integridad	base d'intégrité	целый рациональный базис	цілий раціональний базис	cơ sở nguyên	整性基	整基底	정기저
+48	endliche Integritätsbasis	base de integridad finita	base d'intégrité finie	конечный целый рациональный базис	скінченний цілий раціональний базис	cơ sở nguyên hữu hạn	有限整性基	有限な整基底	유한 정기저
+49	Integritätsbereich	dominio de integridad	domaine d'intégrité	область целостности	область цілісності	miền nguyên	整环	整域	정역
+50	endliche Integritätsbereiche	dominio de integridad finito	domaine d'intégrité fini	конечная область целостности	скінченна область цілісності	miền nguyên hữu hạn	有限整环	有限整域	유한 정역
+51	Invarianten	invariante	invariant	инвариант	інваріант	bất biến	不变量	不変式	불변식
+52	Invariantenkörper	cuerpo de invariantes	corps des invariants	поле инвариантов	поле інваріантів	trường bất biến	不变量域	不変式体	불변체
+53	irreduzible	irreducible	irréductible	неприводимый	незвідний	bất khả quy	不可约	既約	기약
+54	irreduzibles Ideal	ideal irreducible	idéal irréductible	неприводимый идеал	незвідний ідеал	iđêan bất khả quy	不可约理想	既約イデアル	기약아이디얼
+55	isomorphe Abbildung	aplicación isomorfa	application isomorphe	изоморфное отображение	ізоморфне відображення	ánh xạ đẳng cấu	同构映射	同型写像	동형사상
+56	kleinste gemeinsame Vielfache	mínimo común múltiplo	plus petit commun multiple	наименьшее общее кратное	найменше спільне кратне	bội chung nhỏ nhất	最小公倍数	最小公倍数	최소공배수
+57	Kompositionsreihe	serie de composición	suite de composition	композиционный ряд	композиційний ряд	dãy hợp thành	合成列	組成列	합성열
+58	kontinuierliche Gruppe	grupo continuo	groupe continu	непрерывная группа	неперервна група	nhóm liên tục	连续群	連続群	연속군
+59	kontragredient	contragrediente	contragrédient	контрагредиентный	контрагредієнтний	phản biến đổi	逆步	反傾	반변
+60	Kontravarianten	contravariante	contravariant	контравариант	контраваріант	phản biến	逆变式	反変式	반공변식
+61	Kovarianten	covariante	covariant	ковариант	коваріант	hiệp biến	协变式	共変式	공변식
+62	Körper	cuerpo	corps	поле	поле	trường	域	体	체
+63	Körper	cuerpo	corps	поле	поле	trường	域 (体)	体 (斜体)	체 (나눗셈환)
+64	Lagrangeschen Ausdrücke	expresiones lagrangianas	expressions de Lagrange	лагранжевы выражения	лагранжеві вирази	biểu thức Lagrange	Lagrange 表达式	Lagrange式	Lagrange 식
+65	Modul	módulo	module	модуль	модуль	môđun	模	法	법
+66	Modul	módulo	module	модуль	модуль	môđun	模	加群	가군
+67	Modulbasis	base de módulo	base de module	модульный базис	модульний базис	cơ sở môđun	模基	加群基底	가군 기저
+68	Norm	norma	norme	норма	норма	chuẩn	范数	ノルム	노름
+69	Nullideal	ideal cero	idéal nul	нулевой идеал	нульовий ідеал	iđêan không	零理想	零イデアル	영아이디얼
+70	Nullteiler	divisor de cero	diviseur de zéro	делитель нуля	дільник нуля	ước của không	零因子	零因子	영인자
+71	Ordnung	orden	ordre	порядок	порядок	cấp	阶	位数	계수차수
+72	Ordnung	orden	ordre	порядок	порядок	trật tự	阶	オーダー (整環)	오더
+73	Ordnung der Gruppe	orden del grupo	ordre du groupe	порядок группы	порядок групи	cấp của nhóm	群的阶	群の位数	군의 위수
+74	Polaren	polar	polaire	поляра	поляра	cực	极式	極形式	편극
+75	Polarisation	polarización	polarisation	поляризация	поляризація	phép lấy cực	极化	極化	편극
+76	Polynomideale	ideal de polinomios	idéal de polynômes	полиномиальный идеал	поліноміальний ідеал	iđêan đa thức	多项式理想	多項式イデアル	다항식 아이디얼
+77	Primideale	ideal primo	idéal premier	простой идеал	простий ідеал	iđêan nguyên tố	素理想	素イデアル	소아이디얼
+78	Primäre Ideale	ideal primario	idéal primaire	примарный идеал	примарний ідеал	iđêan nguyên sơ	准素理想	準素イデアル	으뜸아이디얼
+79	primären Komponenten	componente primaria	composante primaire	примарная компонента	примарна компонента	thành phần nguyên sơ	准素分量	準素成分	으뜸성분
+80	Primärideal	ideal primario	idéal primaire	примарный идеал	примарний ідеал	iđêan nguyên sơ	准素理想	準素イデアル	으뜸아이디얼
+81	Primärideale	ideal primario	idéal primaire	примарный идеал	примарний ідеал	iđêan nguyên sơ	准素理想	準素イデアル	으뜸아이디얼
+82	Quotientenkörper	cuerpo de cocientes	corps des fractions	поле частных	поле часток	trường các thương	分式域	商体	분수체
+83	Quotientenring	anillo de cocientes	anneau de fractions	кольцо частных	кільце часток	vành thương	分式环	商環	분수환
+84	Rationalbasis	base racional	base rationnelle	рациональный базис	раціональний базис	cơ sở hữu tỷ	有理基	有理基底	유리기저
+85	rationalen Funktionenkörpern	cuerpo de funciones racionales	corps de fonctions rationnelles	поле рациональных функций	поле раціональних функцій	trường hàm hữu tỷ	有理函数域	有理関数体	유리함수체
+86	Reduzent	reductor	réduisant	редуцент	редуцент	bộ quy giản	化简子	還元子	환원자
+87	reduzible Formenreihe	sucesión de formas reducible	série de formes réductible	приводимый ряд форм	звідний ряд форм	dãy dạng khả quy	可化简型列	還元可能な形式列	환원 가능한 형식열
+88	relativ vollständiges System	sistema relativamente completo	système relativement complet	относительно полная система	відносно повна система	hệ đầy đủ tương đối	相对完备系统	相対的完全系	상대 완전계
+89	Restklassenkörper	cuerpo de clases residuales	corps résiduel	поле классов вычетов	поле класів лишків	trường lớp thặng dư	剩余类域	剰余類体	잉여류체
+90	Restklassenring	anillo de clases residuales	anneau quotient	кольцо классов вычетов	кільце класів лишків	vành lớp thặng dư	剩余类环	剰余類環	잉여류환
+91	Resultanten	resultante	résultant	результант	результант	kết thức	结式	終結式	종결식
+92	Riemannschen Fläche	superficie de Riemann	surface de Riemann	риманова поверхность	ріманова поверхня	mặt Riemann	Riemann 曲面	Riemann 面	Riemann 곡면
+93	Satz von der endlichen Kette	teorema de la cadena finita	théorème de la chaîne finie	теорема о конечной цепи	теорема про скінченний ланцюг	định lý về dây chuyền hữu hạn	有限链定理	有限鎖の定理	유한사슬 정리
+94	simultane System zweier quadratischen Formen	sistema simultáneo de dos formas cuadráticas	système simultané de deux formes quadratiques	совместная система двух квадратичных форм	сумісна система двох квадратичних форм	hệ đồng thời của hai dạng toàn phương	两个二次型的联合系统	二つの二次形式の同時系	두 이차형식의 연립계
+95	Spur	traza	trace	след	слід	vết	迹	トレース	대각합
+96	symbolischen Faltungsprozeß	proceso simbólico de plegamiento	procédé symbolique de contraction	символический процесс свертки	символічний процес згортання	quá trình co ký hiệu	符号缩并过程	記号的折り畳み過程	기호적 축약 과정
+97	symbolischen Methode	método simbólico	méthode symbolique	символический метод	символічний метод	phương pháp ký hiệu	符号方法	記号的方法	기호적 방법
+98	symmetrischen Funktionen	función simétrica	fonction symétrique	симметрическая функция	симетрична функція	hàm đối xứng	对称函数	対称関数	대칭함수
+99	Teiler	divisor	diviseur	делитель	дільник	ước	因子	約数	약수
+100	Teilerkette	cadena de divisores	chaîne de diviseurs	цепь делителей	ланцюг дільників	dây chuyền ước	因子链	約数鎖	약수사슬
+101	Teilerkettensatz	condición de cadena de divisores	condition de chaîne des diviseurs	условие цепей делителей	умова ланцюгів дільників	định lý dây chuyền ước	因子链条件	約数鎖条件	약수사슬조건
+102	ternären biquadratischen Form	forma bicuadrática ternaria	forme biquadratique ternaire	тернарная биквадратичная форма	тернарна біквадратична форма	dạng ba biến bậc bốn	三元四次型	三元四次形式	삼원 4차 형식
+103	Transzendenzgrad	grado de trascendencia	degré de transcendance	степень трансцендентности	степінь трансцендентності	bậc siêu việt	超越次数	超越次数	초월 차수
+104	Überschiebung	transvección	transvection	трансвекция	трансвекція	phép hợp trượt	转积	トランスヴェクション	전이연산
+105	Unbestimmten	indeterminada	indéterminée	неопределенная	невизначена	bất định	不定元	不定元	부정원
+106	unzerlegbare	indescomponible	indécomposable	неразложимый	нерозкладний	không phân tích được	不可分	分解不能	분해 불가능
+107	Variationsprobleme	problema variacional	problème variationnel	вариационная задача	варіаційна задача	bài toán biến phân	变分问题	変分問題	변분문제
+108	Variationsrechnung	cálculo de variaciones	calcul des variations	вариационное исчисление	варіаційне числення	phép tính biến phân	变分法	変分法	변분법
+109	Vielfachenkette	cadena de múltiplos	chaîne de multiples	цепь кратных	ланцюг кратних	dây chuyền bội	倍数链	倍数鎖	배수사슬
+110	vollkommenem	perfecto	parfait	совершенный	досконалий	hoàn hảo	完美	完全	완전
+111	Zahlkörpers	cuerpo de números	corps de nombres	числовое поле	числове поле	trường số	数域	数体	수체
+112	Zwischenkörper	cuerpo intermedio	corps intermédiaire	промежуточное поле	проміжне поле	trường trung gian	中间域	中間体	중간체

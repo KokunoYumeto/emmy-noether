@@ -1,0 +1,113 @@
+number	German	English	paper	works in English
+1	absolut irreduzibel	absolutely irreducible	20	Kaltofen, Abstract and § 1, pp. 1–3 of author’s copy
+2	absolut vollständiges System	absolutely complete system	2	Glenn, § 5.1.1, p. 109
+3	algebraisch unabhängigen	algebraically independent	6	Milne, Lemma 9.11, p. 116
+4	algebraischen Funktionen	algebraic functions	14	Stichtenoth, Definition 1.1.1 and Example 1.1.3, p. 1
+5	binärer Formen	binary forms	15	Glenn, § 2.1, p. 29
+6	Charakteristik	characteristic	31	Milne, Ch. 1, pp. 8–10 (characteristic exponent)
+7	charakteristischen Funktion	characteristic function	27	Maclagan, § 7, Definition 7.2 (Hilbert function for a graded algebra)
+8	Darstellungstheorie	representation theory	33	Etingof et al., § 1.3, pp. 7–8
+9	Differente	different	36	Conrad, § 1, p. 1 and § 4
+10	Differentialausdrücke	differential expressions	12	Noether, trans. Tavel, abstract and § 1, equation (3)
+11	Differentialinvarianten	differential invariants	23	Olver, § 1, p. 1
+12	Diskriminante	discriminant	31	Conrad, § 1, p. 1
+13	Divergenzrelationen	divergence relations	13	Noether, trans. Tavel, § 2, equations (12)–(13)
+14	Doppelkettensatz	double chain condition	26	Stacks Project, § 10.53, Lemma 10.53.6 (both chain conditions, Noether imposes the descending condition in nonzero quotients)
+15	Einheitselement	identity element	26	Milne, Ch. 1, basic definitions, p. 14
+16	Einheitsideal	unit ideal	19	Bosch, § 1.1, p. 11, Definition 3
+17	Elementarteiler	elementary divisors	19	Noether, trans. Berlyne, § 12, p. 49
+18	Eliminationstheorie	elimination theory	18	Verschelde, Lecture 2, Resultants
+19	Endlichkeitssatz	finiteness theorem	7	Noether, trans. McLarty, p. 1, opening and conclusion of § 1
+20	Entwicklung nach Polaren	expansion in polars	16	Glenn, § 9.2.1, pp. 183–184 (polarization)
+21	Erhaltungssätze	conservation laws	13	Noether, trans. Tavel, § 6, energy relationships
+22	Erzeugendensystem	system of generators	35	Milne, Ch. 1, pp. 14–15 (algebra generators)
+23	Faltungsprozeß	process of convolution	2	Grace and Young, § 42, pp. 40–41 (convolution, “German Faltung”)
+24	Form	form	1	Glenn, § 2.1, p. 29 (homogeneous polynomial)
+25	Formale Variationsrechnung	formal calculus of variations	21	Noether, trans. Tavel, abstract
+26	Formenreihe	form sequence	2	Glenn, § 9, p. 224 (modular form-sequence, explicitly credited to Noether)
+27	Formensystem	system of forms	2	Glenn, § 5.1.1, pp. 108–109 (complete or fundamental system)
+28	Funktionenkörpers	function field	30	Stichtenoth, Definition 1.1.1, p. 1
+29	Galoisschen Resolvente	Galois resolvent	7	Noether, trans. McLarty, p. 1, § 1
+30	ganz abgeschlossen	integrally closed	30	Milne, Definition 2.8, p. 28
+31	ganz in bezug auf	integral over	30	Milne, Definition 2.5, p. 28 (integrality)
+32	ganze rationale Darstellung	polynomial representation	8	Noether, trans. McLarty, p. 1, § 1 (integral rational presentation)
+33	ganze rationale Funktionen	polynomials	6	Noether, trans. McLarty, p. 1, definition preceding eq. (1)
+34	ganzen algebraischen Zahlen	algebraic integers	9	Milne, Definition 2.5, p. 28
+35	ganzen rationalen (absoluten) Invariante	polynomial (absolute) invariant	7	Noether, trans. McLarty, p. 1, definition preceding eq. (1)
+36	Grad	degree	2	Glenn, § 2.2.1 (Glenn’s order in variables corresponds to Noether’s degree here)
+37	Gruppen mit Operatoren	groups with operators	33	Birkhoff, Applications to algebra, § 4 (groups with operators)
+38	Gruppencharaktere	group characters	28	Etingof et al., § 3.5, Theorem 3.8 (finite group characters)
+39	Gruppenrings	group ring	33	Etingof et al., § 1.2, example 5 (group algebra)
+40	größten gemeinsamen Teiler	greatest common divisor	19	Noether, trans. Berlyne, § 1, p. 7 (sum of ideals)
+41	Hauptideal	principal ideal	30	Bosch, § 1.1, p. 11 (principal ideals)
+42	Hauptordnung	principal order	31	Rothkegel, § 1, p. 155 (maximal order, ring of integers)
+43	Hilbertschen Irreduzibilitätssatz	Hilbert’s irreducibility theorem	11	Serre, Theorem 3.4.1, p. 25
+44	hyperkomplexen Systemen	hypercomplex systems	33	Birkhoff, Applications to algebra, § 3, exercise 4 (hypercomplex algebra)
+45	Idealbasis	ideal basis	19	Noether, trans. Berlyne, § 1, p. 8
+46	infinitesimale Transformation	infinitesimal transformation	13	Noether, trans. Tavel, § 3, following eq. (17)
+47	Integritätsbasis	integrity basis	5	Desmorat et al., Definition 4.1 (polynomial generators in the invariant case)
+48	endliche Integritätsbasis	finite integrity basis	29	Desmorat et al., Definition 4.1 (finite generating set)
+49	Integritätsbereich	integral domain	29	Jacobson, § 2.2, Types of Rings
+50	endliche Integritätsbereiche	finitely generated integral domains	6	Jacobson, § 2.2, Types of Rings (see the qualification in the notation guide)
+51	Invarianten	invariants	2	Glenn, § 9.2.4, p. 190
+52	Invariantenkörper	invariant field	11	Milne, Ch. 3, definition preceding Theorem 3.4 (fixed field)
+53	irreduzible	irreducible	33	Etingof et al., Definition 1.12, p. 8
+54	irreduzibles Ideal	irreducible ideal	19	Noether, trans. Berlyne, § 9, p. 38 (the noncommutative discussion)
+55	isomorphe Abbildung	isomorphic mapping	10	Bosch, § 1.1, Definition 2 (isomorphism of rings)
+56	kleinste gemeinsame Vielfache	least common multiple	19	Noether, trans. Berlyne, § 2, opening, p. 9 (intersection of ideals)
+57	Kompositionsreihe	composition series	33	Birkhoff, Applications to algebra, § 4 (groups with operators and Jordan–Hölder theorem)
+58	kontinuierliche Gruppe	continuous group	13	Noether, trans. Tavel, § 1, definition of finite and infinite continuous groups
+59	kontragredient	contragredient	3	Glenn, § 9.1.2, p. 178
+60	Kontravarianten	contravariants	2	Glenn, § 9.2.4, p. 190
+61	Kovarianten	covariants	2	Glenn, § 9.2.4, p. 190
+62	Körper	field	6	Milne, Definition 1.1, p. 8 (commutative field)
+63	Körper	division ring	33	Jacobson, § 2.2, Types of Rings (in the possibly noncommutative sense)
+64	Lagrangeschen Ausdrücke	Lagrange expressions	13	Noether, trans. Tavel, § 1, between eqs. (2) and (3)
+65	Modul	modulus	2	Glenn, § 5.1.1, pp. 108–109
+66	Modul	module	19	Noether, trans. Berlyne, § 9 (modules relative to a ring)
+67	Modulbasis	module bases	7	Noether, trans. Berlyne, § 1, definition of ideal basis and footnote 8 (ideals called modules)
+68	Norm	norm	31	Milne, Ch. 2, p. 31, Proposition 2.19
+69	Nullideal	zero ideal	31	Bosch, § 1.1, p. 11, Definition 3
+70	Nullteiler	zero divisors	31	Jacobson, § 2.2, Types of Rings
+71	Ordnung	order	2	Glenn, § 2.2.1 (Glenn’s degree in coefficients corresponds to Noether’s order here)
+72	Ordnung	order	31	Rothkegel, § 1, p. 155
+73	Ordnung der Gruppe	order of the group	7	Noether, trans. McLarty, § 2, p. 2
+74	Polaren	polars	2	Glenn, § 9.2.1, pp. 183–184
+75	Polarisation	polarization	2	Glenn, § 9.2.1, pp. 183–184
+76	Polynomideale	polynomial ideals	22	Noether, trans. Berlyne, § 10, polynomial rings
+77	Primideale	prime ideals	19	Noether, trans. Berlyne, § 4, Definition III, p. 16
+78	Primäre Ideale	primary ideals	19	Noether, trans. Berlyne, § 4, Definition III, p. 16
+79	primären Komponenten	primary components	19	Noether, trans. Berlyne, Introduction, p. 3
+80	Primärideal	primary ideal	25	Noether, trans. Berlyne, § 4, Definition III
+81	Primärideale	primary ideals	24	Noether, trans. Berlyne, § 4, Definition III
+82	Quotientenkörper	quotient field	30	Milne, Definition 2.8, p. 28 (field of fractions)
+83	Quotientenring	ring of quotients	30	Bosch, § 1.2, p. 21, Example (2) (total quotient ring)
+84	Rationalbasis	rational basis	5	Milne, Theorem 9.19, p. 117 (field generation, one-variable case)
+85	rationalen Funktionenkörpern	rational function fields	6	Stichtenoth, Example 1.1.3, p. 1 (one variable)
+86	Reduzent	reducent	2	Glenn, §§ 8–9, pp. 222–225 (reducible modulus and form-sequence; Noether defines the word in paper 2, § 3, and reducent is taken over from her German)
+87	reduzible Formenreihe	reducible form sequence	2	Glenn, §§ 8–9, pp. 222–225 (reducible modulus and form-sequences)
+88	relativ vollständiges System	relatively complete system	2	Glenn, § 5.1.1, pp. 108–109
+89	Restklassenkörper	residue class field	31	Milne, Ch. 7, p. 127 (residue field)
+90	Restklassenring	residue class ring	31	Milne, Ch. 1, p. 14 (quotient ring)
+91	Resultanten	resultants	22	Verschelde, Lecture 2, Resultants
+92	Riemannschen Fläche	Riemann surface	14	Milne, Example 9.15(b), p. 117
+93	Satz von der endlichen Kette	theorem on the finite chain	19	Noether, trans. Berlyne, § 1, Theorem I, p. 8 (ascending chain condition)
+94	simultane System zweier quadratischen Formen	simultaneous system of two quadratic forms	2	Glenn, § 9.2.4, pp. 188–190
+95	Spur	trace	31	Milne, Ch. 2, p. 31, Proposition 2.19
+96	symbolischen Faltungsprozeß	symbolic process of convolution	4	Grace and Young, § 42, pp. 40–41 (convolution)
+97	symbolischen Methode	symbolic method	3	Glenn, § 4.3.1, pp. 82–83 (symbolical products)
+98	symmetrischen Funktionen	symmetric functions	7	Noether, trans. McLarty, p. 1, § 1
+99	Teiler	divisor	19	Noether, trans. Berlyne, § 1, p. 7
+100	Teilerkette	divisor chain	26	Noether, trans. Berlyne, § 1, Theorem I (ascending chain condition)
+101	Teilerkettensatz	divisor chain condition	29	Noether, trans. Berlyne, § 1, Theorem I, p. 8 (ascending chain condition)
+102	ternären biquadratischen Form	ternary quartic form	2	Glenn, §§ 2.2.1, 9.2.1 (ternary homogeneous form of variable degree four)
+103	Transzendenzgrad	transcendence degree	29	Milne, Ch. 9, preceding Example 9.15 and Proposition 9.16, pp. 116–117
+104	Überschiebung	transvection	2	Glenn, § 9.2.1, pp. 183–184
+105	Unbestimmten	indeterminates	6	Milne, § 1.5, p. 10
+106	unzerlegbare	indecomposable	33	Etingof et al., Definition 1.15, p. 8
+107	Variationsprobleme	variational problems	13	Noether, trans. Tavel, abstract (problems in variation)
+108	Variationsrechnung	calculus of variations	13	Noether, trans. Tavel, abstract
+109	Vielfachenkette	multiple chain	26	Stacks Project, § 10.53, Definition 10.53.1 (descending chain condition)
+110	vollkommenem	perfect	31	Milne, Proposition 2.24, p. 33
+111	Zahlkörpers	number field	30	Milne, p. 2 (definition of algebraic number field)
+112	Zwischenkörper	intermediate field	29	Milne, Ch. 9, Theorem 9.19, p. 117

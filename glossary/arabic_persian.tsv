@@ -1,0 +1,181 @@
+German	English	Arabic	Persian	remark
+Satz	theorem	مبرهنة	قضیه	heading and names of theorems; 'Satz 3' -> المبرهنة 3 / قضیه‌ی 3
+Hilfssatz	lemma	تمهيدية	لم	
+Beweis	proof	البرهان	برهان	heading; the verb beweisen: برهن / اثبات کردن
+Definition	definition	تعريف	تعریف	
+Folgerung	corollary	نتيجة	نتیجه	
+Bemerkung	remark	ملاحظة	تذکر	also Anmerkung
+Zusatz	addendum	إضافة	افزوده	
+Voraussetzung	hypothesis	فرض	فرض	
+Behauptung	assertion (to be proved)	الادعاء	حکم	
+Beispiel	example	مثال	مثال	
+Fall	case	حالة	حالت	
+Axiom	axiom	مسلّمة	اصل	
+Kriterium	criterion	معيار	محک	
+Einleitung	introduction	مقدمة	مقدمه	
+Gruppe	group	زمرة	گروه	
+Untergruppe	subgroup	زمرة جزئية	زیرگروه	
+Ring	ring	حلقة	حلقه	
+Unterring	subring	حلقة جزئية	زیرحلقه	
+Körper	field	حقل	میدان	commutative field
+Unterkörper	subfield	حقل جزئي	زیرمیدان	also Teilkörper
+Erweiterung	extension	توسيع	توسیع	
+Erweiterungskörper	extension field	حقل توسيع	میدان توسیع	
+Erweiterungsring	extension ring	حلقة توسيع	حلقه‌ی توسیع	
+Grundkörper	ground field	الحقل الأساسي	میدان پایه	
+Primkörper	prime field	الحقل الأولي	میدان اول	
+Zwischenkörper	intermediate field	حقل وسيط	میدان میانی	
+Zahlkörper	number field	حقل أعداد	میدان عددی	
+Funktionenkörper	function field	حقل دوال	میدان توابع	
+Quotientenkörper	field of quotients (fractions)	حقل الكسور	میدان کسرها	
+Quotientenring	ring of quotients (fractions)	حلقة الكسور	حلقه‌ی کسرها	Noether's Quotientenring is a ring of fractions, never R/a
+Restklasse	residue class	صف البواقي	رده‌ی مانده	a class modulo an ideal or module
+Restklassenring	residue class ring	حلقة صفوف البواقي	حلقه‌ی خارج‌قسمتی	R/a
+Restklassenkörper	residue class field	حقل صفوف البواقي	میدان مانده	
+Zerfällungskörper	splitting field	حقل الانشطار	میدان شکافنده	alias
+Nullstellenkörper	root field	حقل الجذور	میدان ریشه‌ها	
+Charakteristik	characteristic	مميِّز	مشخصه	of a field or ring: مميِّز الحقل / مشخصه‌ی میدان; Körper der Charakteristik p: حقل مميِّزه p / میدان با مشخصه‌ی p; see Diskriminante
+Integritätsbereich	integral domain	منطقة صحيحة	دامنه‌ی صحیح	
+Bereich	domain	نطاق	حوزه	Noether's 'Bereich' (Rationalitätsbereich, Koeffizientenbereich ...)
+Rationalitätsbereich	domain of rationality	نطاق النسبية	حوزه‌ی گویایی	
+Koeffizientenbereich	domain of coefficients	نطاق المعاملات	حوزه‌ی ضرایب	
+Polynombereich	polynomial domain	حلقة كثيرات الحدود	حلقه‌ی چندجمله‌ای‌ها	
+Hauptidealring	principal ideal ring	حلقة مثاليات رئيسية	حلقه‌ی ایده‌آل‌های اصلی	
+Matrizenring	matrix ring	حلقة المصفوفات	حلقه‌ی ماتریس‌ها	
+Produktring	product ring	حلقة الجداء	حلقه‌ی حاصل‌ضرب	
+Multiplikationsring	multiplication ring	حلقة الضرب	حلقه‌ی ضرب	
+Automorphismenring	ring of automorphisms	حلقة التماثلات الذاتية	حلقه‌ی خودریختی‌ها	Noether's term, kept literally
+Algebra	algebra	جبر	جبر	plural Algebren: جبور / جبرها
+Divisionsalgebra	division algebra	جبر قسمة	جبر تقسیم	
+Schiefkörper	skew field	حقل متخالف	حلقه‌ی تقسیم	alias
+hyperkomplexes System	hypercomplex system	منظومة فوق مركبة	دستگاه ابرمختلط	also hyperkomplexe Größen: كميات فوق مركبة / کمیت‌های ابرمختلط
+Zentrum	centre	مركز	مرکز	
+Normalbasis	normal basis	قاعدة ناظمية	پایه‌ی نرمال	
+Basis	basis	قاعدة	پایه	earlier papers' usage (القاعدة النسبية, القاعدة الدنيا, القاعدة التكاملية)
+Galoisgruppe	Galois group	زمرة غالوا	گروه گالوا	
+Galoissche Theorie	Galois theory	نظرية غالوا	نظریه‌ی گالوا	
+Automorphismus	automorphism	تماثل ذاتي	خودریختی	Noether's term, kept as she uses it
+Isomorphismus	isomorphism	تماثل	یکریختی	also Isomorphie; isomorph: متماثل / یکریخت
+Homomorphismus	homomorphism	تشاكل	همریختی	homomorph: متشاكل / همریخت
+Operator	operator	مؤثر	عملگر	Gruppe mit Operatoren: زمرة ذات مؤثرات / گروه با عملگرها
+Darstellung	representation	تمثيل	نمایش	also the expression of an element as ...: by context
+Darstellungsmodul	representation module	مودول التمثيل	مدول نمایش	
+Darstellungsklasse	representation class	صنف التمثيلات	رده‌ی نمایش	
+Darstellungstheorie	representation theory	نظرية التمثيلات	نظریه‌ی نمایش	
+Gruppendeterminante	group determinant	محددة الزمرة	دترمینان گروه	
+Charakter	character (of a group)	شخصية	سرشت	not Charakteristik
+Modul	module	مودول	مدول	from Paper 3 on (Hilbert's, Kronecker's, Dedekind's and the modern sense; Modulsystem: منظومة مودولات / دستگاه مدول‌ها). In Papers 1-2 the classical modulus of Gordan's method: المقياس / پیمانه (earlier decisions)
+Rechtsmodul	right module	مودول أيمن	مدول راست	
+Linksmodul	left module	مودول أيسر	مدول چپ	
+Doppelmodul	double module	مودول ثنائي	دومدول	
+Linksideal	left ideal	مثالي أيسر	ایده‌آل چپ	
+Rechtsideal	right ideal	مثالي أيمن	ایده‌آل راست	
+zweiseitiges Ideal	two-sided ideal	مثالي ثنائي الجانب	ایده‌آل دوطرفه	
+Kompositionsreihe	composition series	متسلسلة تركيب	سری ترکیبی	
+Teilerkettensatz	divisor chain theorem	مبرهنة سلسلة القواسم	قضیه‌ی زنجیر مقسوم‌علیه‌ها	alias with the modern name: شرط السلسلة الصاعدة / شرط زنجیر افزایشی
+Vielfachenkettensatz	multiple chain theorem	مبرهنة سلسلة المضاعفات	قضیه‌ی زنجیر مضرب‌ها	alias with the modern name: شرط السلسلة النازلة / شرط زنجیر کاهشی
+Doppelkettensatz	double chain theorem	مبرهنة السلسلة المزدوجة	قضیه‌ی زنجیر دوگانه	alias
+Isomorphiesatz	isomorphism theorem	مبرهنة التماثل	قضیه‌ی یکریختی	
+Fundamentalsatz	fundamental theorem	المبرهنة الأساسية	قضیه‌ی بنیادی	
+Hauptsatz	main theorem	المبرهنة الرئيسية	قضیه‌ی اصلی	
+Erzeugendensystem	system of generators	منظومة مولدات	دستگاه مولد	
+Repräsentantensystem	system of representatives	منظومة ممثلين	دستگاه نمایندگان	
+Vertauschbarkeit	commutativity	قابلية التبديل	جابه‌جاپذیری	
+Ideal	ideal	مثالي	ایده‌آل	plural مثاليات / ایده‌آل‌ها
+Primideal	prime ideal	مثالي أولي	ایده‌آل اول	
+Primärideal	primary ideal	مثالي ابتدائي	ایده‌آل اولیه	
+Hauptideal	principal ideal	مثالي رئيسي	ایده‌آل اصلی	
+Einheitsideal	unit ideal	مثالي الوحدة	ایده‌آل یکه	
+Nullideal	zero ideal	المثالي الصفري	ایده‌آل صفر	
+Grundideal	fundamental ideal	المثالي الأساسي	ایده‌آل بنیادی	
+Erweiterungsideal	extension ideal	مثالي التوسيع	ایده‌آل توسیع	
+Primärkomponente	primary component	مركبة ابتدائية	مؤلفه‌ی اولیه	
+Komponente	component	مركبة	مؤلفه	
+Durchschnitt	intersection	تقاطع	اشتراک	
+Idealbasis	ideal basis	قاعدة المثالي	پایه‌ی ایده‌آل	
+Modulbasis	module basis	قاعدة المودول	پایه‌ی مدول	
+Idealklasse	ideal class	صنف المثاليات	رده‌ی ایده‌آل	
+Klasse	class	صنف	رده	except Restklasse; 'Reihe/Zeile' (row) stays صف / ردیف
+Klassenkörper	class field	حقل الأصناف	میدان رده	
+Teiler	divisor	قاسم	مقسوم‌علیه	
+Vielfaches	multiple	مضاعف	مضرب	
+größter gemeinsamer Teiler	greatest common divisor	القاسم المشترك الأكبر	بزرگ‌ترین مقسوم‌علیه مشترک	
+kleinstes gemeinsames Vielfaches	least common multiple	المضاعف المشترك الأصغر	کوچک‌ترین مضرب مشترک	
+teilerfremd	coprime	أوليان فيما بينهما	نسبت به هم اول	Teilerfremdheit: كونها أولية فيما بينها / نسبت به هم اول بودن
+Teilbarkeit	divisibility	قابلية القسمة	بخش‌پذیری	
+Zerlegung	decomposition	تفكيك	تجزیه	Zerlegung in Faktoren (factorization): تحليل إلى عوامل / تجزیه به عامل‌ها
+Differente	different	الفارق	دیفرنت	alias
+Diskriminante	discriminant	المميِّز	مبین	Arabic uses مميِّز for the discriminant and for the characteristic: at the first occurrence of each in a paper the German term follows in brackets, and neither is written bare where both occur (Papers 31, 37, 40, 43); Diskriminantensatz: مبرهنة المميِّز / قضیه‌ی مبین
+Diskriminantenideal	discriminant ideal	مثالي المميِّز	ایده‌آل مبین	
+Norm	norm	نظيم	نرم	
+Spur	trace	أثر	اثر	
+Einheit	unit (invertible element)	وحدة	یکه	
+Einheitselement	unit element	العنصر المحايد	عنصر یکه	
+Nullteiler	zero divisor	قاسم للصفر	مقسوم‌علیه صفر	
+Idempotent	idempotent	عنصر متساوي القوى	خودتوان	
+nilpotent	nilpotent	معدوم القوى	پوچ‌توان	
+Ordnung	order (of an algebra, number field)	رتبة	مرتبه	in Papers 1-2 the source-defined coefficient order (earlier decisions); order of a group: رتبة / مرتبه
+Maximalordnung	maximal order	رتبة عظمى	مرتبه‌ی ماکسیمال	
+Hauptordnung	principal order	الرتبة الرئيسية	مرتبه‌ی اصلی	
+Rang	rank	مرتبة	رتبه	Arabic مرتبة keeps rank apart from رتبة (order)
+Führer	conductor	الموصِّل	رسانا	alias
+Verzweigung	ramification	تفرع	انشعاب	Verzweigungsstelle: نقطة تفرع / نقطه‌ی انشعاب
+Stelle	place (point)	موضع	نقطه	on a curve or Riemann surface
+Faktorensystem	factor set	منظومة عوامل	دستگاه عامل‌ها	alias
+verschränktes Produkt	crossed product	جداء متقاطع	حاصل‌ضرب متقاطع	alias
+Normenrest	norm residue	باقي النظيم	مانده‌ی نرم	
+Hauptgeschlechtssatz	principal genus theorem	مبرهنة الجنس الرئيسي	قضیه‌ی جنس اصلی	
+Primzahl	prime number	عدد أولي	عدد اول	
+ganze Zahl	integer	عدد صحيح	عدد صحیح	ganz (über) = integral (over): صحيح (على) / صحیح (روی)
+ganz abgeschlossen	integrally closed	مغلق صحيحًا	به‌طور صحیح بسته	
+algebraische Zahl	algebraic number	عدد جبري	عدد جبری	
+Zahlentheorie	number theory	نظرية الأعداد	نظریه‌ی اعداد	
+Polynom	polynomial	كثيرة حدود	چندجمله‌ای	plural كثيرات حدود / چندجمله‌ای‌ها
+Form	form (homogeneous polynomial)	حدودية متجانسة	فرم	earlier decision (Papers 1-2), for every paper
+Linearform	linear form	صيغة خطية	فرم خطی	also the named forms of elimination theory: Resultantenform صيغة المحصلة / فرم برآیند; Elementarteilerform صيغة القواسم الأولية / فرم مقسوم‌علیه‌های مقدماتی
+Unbestimmte	indeterminate	متغير غير معيَّن	متغیر نامعین	earlier usage
+Veränderliche	variable	متغير	متغیر	
+Koeffizient	coefficient	معامل	ضریب	
+Potenzprodukt	power product	جداء قوى	حاصل‌ضرب توان‌ها	
+Resultante	resultant	المحصِّلة	برآیند	earlier usage
+Elimination	elimination	الحذف	حذف	
+Eliminationstheorie	elimination theory	نظرية الحذف	نظریه‌ی حذف	
+Elementarteiler	elementary divisor	قاسم أولي (القواسم الأولية)	مقسوم‌علیه مقدماتی	
+Invariante	invariant	لامتغير	ناوردا	earlier decision
+Kovariante	covariant	ملازم موافق للتغير	هموردا	earlier decision
+Differentialinvariante	differential invariant	لامتغير تفاضلي	ناوردای دیفرانسیلی	
+Invariantentheorie	invariant theory	نظرية اللامتغيرات	نظریه‌ی ناورداها	
+Integritätsbasis	integrity basis	القاعدة التكاملية	پایه‌ی صحیح	earlier usage (Paper 5)
+Transzendenzgrad	transcendence degree	درجة التسامي	درجه‌ی تعالی	
+Spezialisierung	specialization	تخصيص	خاص‌سازی	
+Nullstelle	zero (of a polynomial)	صفر	صفر	Wurzel (root): جذر / ریشه
+Substitution	substitution	تعويض	جایگذاری	
+Transformation	transformation	تحويل	تبدیل	
+Determinante	determinant	محدِّدة	دترمینان	
+Matrix	matrix	مصفوفة	ماتریس	
+Funktionalmatrix	functional matrix	مصفوفة يعقوبية	ماتریس ژاکوبی	alias
+Dimension	dimension	بُعد	بعد	
+Grad	degree	درجة	درجه	in Papers 1-2 the source-defined variable degree (earlier decisions)
+linear unabhängig	linearly independent	مستقل خطيًّا	مستقل خطی	
+algebraisch unabhängig	algebraically independent	مستقل جبريًّا	مستقل جبری	
+Polare	polar	قطبية	قطبی	
+Endlichkeit	finiteness	النهائية	متناهی‌بودن	Endlichkeitssatz: مبرهنة النهائية / قضیه‌ی متناهی‌بودن
+Variationsproblem	variational problem	مسألة تغايرية	مسئله‌ی وردشی	
+Variationsrechnung	calculus of variations	حساب التغايرات	حساب تغییرات	
+Erhaltungssatz	conservation law	قانون الانحفاظ	قانون پایستگی	
+Divergenz	divergence	تباعد	دیورژانس	Divergenzrelation: علاقة تباعد / رابطه‌ی دیورژانسی
+Ableitung	derivative	مشتقة	مشتق	
+Differentialquotient	differential quotient	خارج القسمة التفاضلي	خارج‌قسمت دیفرانسیلی	
+Differenzenquotient	difference quotient	خارج قسمة الفروق	خارج‌قسمت تفاضلی	
+Integral	integral	تكامل	انتگرال	
+Riemannsche Fläche	Riemann surface	سطح ريمان	رویه‌ی ریمان	
+Kurve	curve	منحنى	خم	
+Fläche	surface	سطح	رویه	
+Punktgruppe	group of points (on a curve)	مجموعة نقاط	دسته‌ی نقطه‌ها	Brill-Noether sense: a set of points, not a group; alias
+Restsatz	residue theorem (Brill-Noether)	مبرهنة الباقي	قضیه‌ی باقی‌مانده	alias
+Potenzreihe	power series	متسلسلة قوى	سری توانی	
+Reihenentwicklung	series expansion	نشر في متسلسلة	بسط به سری	
+Größe	quantity	كمية	کمیت	
+Gesamtheit	totality	جملة	مجموعه	
+Wertsystem	system of values	منظومة قيم	دستگاه مقادیر	
+Länge	length	طول	طول	

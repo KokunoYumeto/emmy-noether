@@ -84,6 +84,7 @@ Thirty-three papers (1–16, 18–31, 33, 35 and 36) in the German original and 
 - **Volume 1**, German, English, Spanish, French, Russian, Ukrainian, Vietnamese: [PDF, 2,210 pp.](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-22/noether-selected-papers-1907-1930-volume-1-es-fr-ru-uk-vi.pdf) · [Hexagon 2612.03292v2](https://hexagonmath.org/2612.03292v2)
 - **Volume 2**, German, English, Chinese (both scripts), Japanese, Korean: [PDF, 1,678 pp.](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-22/noether-selected-papers-1907-1930-volume-2-zh-ja-ko.pdf) · [Hexagon 2612.05784](https://hexagonmath.org/2612.05784)
 - [Release of 22 December 2026 with checksums](https://github.com/KokunoYumeto/emmy-noether/releases/tag/noether-selected-2026-12-22)
+- **Glossaries as tables:** the terms in German, English and eight more languages with references, and German–English–Arabic–Persian: [glossary/](glossary/)
 
 For this volume Claude Opus 5.6 at effort extra high read every one of these papers in Spanish, French, Russian, Ukrainian, Vietnamese, Chinese, Japanese and Korean whole beside the German and corrected it. For these 33 papers the volume has the newer text. The collected editions below hold Papers 1–43 and keep the text of their release dates until they take over the corrections.
 
