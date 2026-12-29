@@ -2,6 +2,8 @@
 
 Editions of Emmy Noether's collected mathematical works: the German source text, twelve AI-translated collections in ten languages (Chinese and Interslavic each in two scripts), and partial translations in four more languages. Each collection includes papers 1-43; the lectures "Algebra der hyperkomplexen Größen" (winter semester 1929/30) written up by M. Deuring; H. Kapferer's paper with its supplement written jointly with E. Noether; bibliography and the lists of short communications, book reviews and books produced with Emmy Noether's participation.
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Noether_Papers_original_and_English.epub) (EPUB, 1.6 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Noether_Papers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 Every collection is published as two text layers, each as a PDF, a single editable LaTeX file and a source archive:
 
 - **Base text** keeps the readings of the original printings; editorial notes discuss the readings in question.
